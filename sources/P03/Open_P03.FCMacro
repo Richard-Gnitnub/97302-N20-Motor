@@ -1,0 +1,11 @@
+"""Open the P03 model with its matched bevel parameter module loaded."""
+from pathlib import Path
+import sys
+import FreeCAD as App
+
+folder = Path(__file__).resolve().parent
+if str(folder) not in sys.path:
+    sys.path.insert(0, str(folder))
+import editable_bevel
+
+App.openDocument(str(folder / '97302_N20_Bogie_A_P03.FCStd'))

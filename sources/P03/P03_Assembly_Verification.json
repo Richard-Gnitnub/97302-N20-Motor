@@ -1,0 +1,787 @@
+{
+  "source_freecad_sha256": "f9d3419c5d4d1e86d806abbdcd1b1fa926b0e90283c08a7b05dcc35b9b3ce926",
+  "motor_step_sha256": "41ae8cfe2c247582fd2567b633aea7e7b0b6371992b205fbb69e26ac10b0fadd",
+  "source_fixed_witness": "R05 shell and roof with R13 cab, short plates and relocated plug",
+  "drive_centres_intersection_mm": [
+    47.3333333333333,
+    0.0,
+    7.16666666666667
+  ],
+  "nominal_motor_flange_mm": [
+    47.3333333333333,
+    0,
+    20.6666666666667
+  ],
+  "pickup_translation_xyz_mm": [
+    -18.0,
+    0.65,
+    2.0
+  ],
+  "nominal_auxiliary_interference": {
+    "OpenCarrier": {},
+    "AxleKeeper": {},
+    "YokeSeatA": {},
+    "UprightMount": {},
+    "N20": {},
+    "VerticalPinion": {},
+    "DrivenAxleGear": {}
+  },
+  "outer_travel": [
+    {
+      "free_axle_mm": -0.15,
+      "driven_axle_mm": -0.03,
+      "interference": {
+        "OpenCarrier": {},
+        "AxleKeeper": {},
+        "YokeSeatA": {},
+        "UprightMount": {}
+      }
+    },
+    {
+      "free_axle_mm": -0.15,
+      "driven_axle_mm": 0,
+      "interference": {
+        "OpenCarrier": {},
+        "AxleKeeper": {},
+        "YokeSeatA": {},
+        "UprightMount": {}
+      }
+    },
+    {
+      "free_axle_mm": -0.15,
+      "driven_axle_mm": 0.03,
+      "interference": {
+        "OpenCarrier": {},
+        "AxleKeeper": {},
+        "YokeSeatA": {},
+        "UprightMount": {}
+      }
+    },
+    {
+      "free_axle_mm": 0,
+      "driven_axle_mm": -0.03,
+      "interference": {
+        "OpenCarrier": {},
+        "AxleKeeper": {},
+        "YokeSeatA": {},
+        "UprightMount": {}
+      }
+    },
+    {
+      "free_axle_mm": 0,
+      "driven_axle_mm": 0,
+      "interference": {
+        "OpenCarrier": {},
+        "AxleKeeper": {},
+        "YokeSeatA": {},
+        "UprightMount": {}
+      }
+    },
+    {
+      "free_axle_mm": 0,
+      "driven_axle_mm": 0.03,
+      "interference": {
+        "OpenCarrier": {},
+        "AxleKeeper": {},
+        "YokeSeatA": {},
+        "UprightMount": {}
+      }
+    },
+    {
+      "free_axle_mm": 0.15,
+      "driven_axle_mm": -0.03,
+      "interference": {
+        "OpenCarrier": {},
+        "AxleKeeper": {},
+        "YokeSeatA": {},
+        "UprightMount": {}
+      }
+    },
+    {
+      "free_axle_mm": 0.15,
+      "driven_axle_mm": 0,
+      "interference": {
+        "OpenCarrier": {},
+        "AxleKeeper": {},
+        "YokeSeatA": {},
+        "UprightMount": {}
+      }
+    },
+    {
+      "free_axle_mm": 0.15,
+      "driven_axle_mm": 0.03,
+      "interference": {
+        "OpenCarrier": {},
+        "AxleKeeper": {},
+        "YokeSeatA": {},
+        "UprightMount": {}
+      }
+    }
+  ],
+  "centre_travel": [
+    {
+      "lateral_mm": -0.95,
+      "vertical_mm": -0.25,
+      "interference": {
+        "OpenCarrier": {},
+        "AxleKeeper": {},
+        "YokeSeatA": {},
+        "UprightMount": {}
+      }
+    },
+    {
+      "lateral_mm": -0.95,
+      "vertical_mm": 0,
+      "interference": {
+        "OpenCarrier": {},
+        "AxleKeeper": {},
+        "YokeSeatA": {},
+        "UprightMount": {}
+      }
+    },
+    {
+      "lateral_mm": -0.95,
+      "vertical_mm": 0.3,
+      "interference": {
+        "OpenCarrier": {},
+        "AxleKeeper": {},
+        "YokeSeatA": {},
+        "UprightMount": {}
+      }
+    },
+    {
+      "lateral_mm": 0,
+      "vertical_mm": -0.25,
+      "interference": {
+        "OpenCarrier": {},
+        "AxleKeeper": {},
+        "YokeSeatA": {},
+        "UprightMount": {}
+      }
+    },
+    {
+      "lateral_mm": 0,
+      "vertical_mm": 0,
+      "interference": {
+        "OpenCarrier": {},
+        "AxleKeeper": {},
+        "YokeSeatA": {},
+        "UprightMount": {}
+      }
+    },
+    {
+      "lateral_mm": 0,
+      "vertical_mm": 0.3,
+      "interference": {
+        "OpenCarrier": {},
+        "AxleKeeper": {},
+        "YokeSeatA": {},
+        "UprightMount": {}
+      }
+    },
+    {
+      "lateral_mm": 0.95,
+      "vertical_mm": -0.25,
+      "interference": {
+        "OpenCarrier": {},
+        "AxleKeeper": {},
+        "YokeSeatA": {},
+        "UprightMount": {}
+      }
+    },
+    {
+      "lateral_mm": 0.95,
+      "vertical_mm": 0,
+      "interference": {
+        "OpenCarrier": {},
+        "AxleKeeper": {},
+        "YokeSeatA": {},
+        "UprightMount": {}
+      }
+    },
+    {
+      "lateral_mm": 0.95,
+      "vertical_mm": 0.3,
+      "interference": {
+        "OpenCarrier": {},
+        "AxleKeeper": {},
+        "YokeSeatA": {},
+        "UprightMount": {}
+      }
+    }
+  ],
+  "critical_sweep": [
+    {
+      "angles_deg": [
+        -7.625,
+        -0.7097947334967217,
+        0.0
+      ],
+      "parts": {
+        "OpenCarrier": {
+          "least_clearance_mm": 3.5419727432997457,
+          "nearest": "LocalCabPlateA",
+          "overlaps_mm3": {}
+        },
+        "AxleKeeper": {
+          "least_clearance_mm": 7.465953705413518,
+          "nearest": "R13BonnetA",
+          "overlaps_mm3": {}
+        },
+        "YokeSeatA": {
+          "least_clearance_mm": 0.9128993791493795,
+          "nearest": "LocalCabPlateA",
+          "overlaps_mm3": {}
+        },
+        "UprightMount": {
+          "least_clearance_mm": 0.7750564924439892,
+          "nearest": "R03BodyShellGearRelief",
+          "overlaps_mm3": {}
+        },
+        "N20": {
+          "least_clearance_mm": 1.0374856098286642,
+          "nearest": "R03BodyShellGearRelief",
+          "overlaps_mm3": {}
+        },
+        "VerticalPinion": {
+          "least_clearance_mm": 7.536564179374871,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        },
+        "DrivenAxleGear": {
+          "least_clearance_mm": 9.154210748535126,
+          "nearest": "R03BodyShellGearRelief",
+          "overlaps_mm3": {}
+        }
+      }
+    },
+    {
+      "angles_deg": [
+        -7.625,
+        0.7097947334967217,
+        0.0
+      ],
+      "parts": {
+        "OpenCarrier": {
+          "least_clearance_mm": 3.4716037012512193,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        },
+        "AxleKeeper": {
+          "least_clearance_mm": 7.940348566570046,
+          "nearest": "R13RetainedCabA",
+          "overlaps_mm3": {}
+        },
+        "YokeSeatA": {
+          "least_clearance_mm": 0.9754034223119135,
+          "nearest": "R02APivotBridge",
+          "overlaps_mm3": {}
+        },
+        "UprightMount": {
+          "least_clearance_mm": 0.7243545291467721,
+          "nearest": "R03BodyShellGearRelief",
+          "overlaps_mm3": {}
+        },
+        "N20": {
+          "least_clearance_mm": 1.016664882710625,
+          "nearest": "R03BodyShellGearRelief",
+          "overlaps_mm3": {}
+        },
+        "VerticalPinion": {
+          "least_clearance_mm": 6.923719960843168,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        },
+        "DrivenAxleGear": {
+          "least_clearance_mm": 8.383913465948194,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        }
+      }
+    },
+    {
+      "angles_deg": [
+        -7.475,
+        0,
+        0
+      ],
+      "parts": {
+        "OpenCarrier": {
+          "least_clearance_mm": 3.578097456869895,
+          "nearest": "LocalCabPlateA",
+          "overlaps_mm3": {}
+        },
+        "AxleKeeper": {
+          "least_clearance_mm": 7.7637216634508945,
+          "nearest": "R13RetainedCabA",
+          "overlaps_mm3": {}
+        },
+        "YokeSeatA": {
+          "least_clearance_mm": 0.9912148276459796,
+          "nearest": "LocalCabPlateA",
+          "overlaps_mm3": {}
+        },
+        "UprightMount": {
+          "least_clearance_mm": 0.8278052888877159,
+          "nearest": "R03BodyShellGearRelief",
+          "overlaps_mm3": {}
+        },
+        "N20": {
+          "least_clearance_mm": 1.1102003866051469,
+          "nearest": "R03BodyShellGearRelief",
+          "overlaps_mm3": {}
+        },
+        "VerticalPinion": {
+          "least_clearance_mm": 7.309211491582085,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        },
+        "DrivenAxleGear": {
+          "least_clearance_mm": 8.776823056096395,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        }
+      }
+    },
+    {
+      "angles_deg": [
+        -7.274,
+        -0.7097947334967217,
+        0.0
+      ],
+      "parts": {
+        "OpenCarrier": {
+          "least_clearance_mm": 3.564081113308367,
+          "nearest": "LocalCabPlateA",
+          "overlaps_mm3": {}
+        },
+        "AxleKeeper": {
+          "least_clearance_mm": 7.571461693609468,
+          "nearest": "R13BonnetA",
+          "overlaps_mm3": {}
+        },
+        "YokeSeatA": {
+          "least_clearance_mm": 0.9002311334817618,
+          "nearest": "LocalCabPlateA",
+          "overlaps_mm3": {}
+        },
+        "UprightMount": {
+          "least_clearance_mm": 0.9549222920651614,
+          "nearest": "R03BodyShellGearRelief",
+          "overlaps_mm3": {}
+        },
+        "N20": {
+          "least_clearance_mm": 1.230867381371322,
+          "nearest": "R03BodyShellGearRelief",
+          "overlaps_mm3": {}
+        },
+        "VerticalPinion": {
+          "least_clearance_mm": 7.515702154178597,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        },
+        "DrivenAxleGear": {
+          "least_clearance_mm": 9.16716367021616,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        }
+      }
+    },
+    {
+      "angles_deg": [
+        -7.274,
+        0.7097947334967217,
+        0.0
+      ],
+      "parts": {
+        "OpenCarrier": {
+          "least_clearance_mm": 3.480985206445599,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        },
+        "AxleKeeper": {
+          "least_clearance_mm": 8.029110888200242,
+          "nearest": "R13RetainedCabA",
+          "overlaps_mm3": {}
+        },
+        "YokeSeatA": {
+          "least_clearance_mm": 0.9754034223119135,
+          "nearest": "R02APivotBridge",
+          "overlaps_mm3": {}
+        },
+        "UprightMount": {
+          "least_clearance_mm": 0.9042230517916263,
+          "nearest": "R03BodyShellGearRelief",
+          "overlaps_mm3": {}
+        },
+        "N20": {
+          "least_clearance_mm": 1.210999810212698,
+          "nearest": "R03BodyShellGearRelief",
+          "overlaps_mm3": {}
+        },
+        "VerticalPinion": {
+          "least_clearance_mm": 6.90702307650109,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        },
+        "DrivenAxleGear": {
+          "least_clearance_mm": 8.349899620143379,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        }
+      }
+    },
+    {
+      "angles_deg": [
+        -7.124,
+        0,
+        0
+      ],
+      "parts": {
+        "OpenCarrier": {
+          "least_clearance_mm": 3.599604479303596,
+          "nearest": "LocalCabPlateA",
+          "overlaps_mm3": {}
+        },
+        "AxleKeeper": {
+          "least_clearance_mm": 7.856092204105439,
+          "nearest": "R13RetainedCabA",
+          "overlaps_mm3": {}
+        },
+        "YokeSeatA": {
+          "least_clearance_mm": 0.9766075574874721,
+          "nearest": "LocalCabPlateA",
+          "overlaps_mm3": {}
+        },
+        "UprightMount": {
+          "least_clearance_mm": 1.0074313799187704,
+          "nearest": "R03BodyShellGearRelief",
+          "overlaps_mm3": {}
+        },
+        "N20": {
+          "least_clearance_mm": 1.3041823228565939,
+          "nearest": "R03BodyShellGearRelief",
+          "overlaps_mm3": {}
+        },
+        "VerticalPinion": {
+          "least_clearance_mm": 7.288473889912062,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        },
+        "DrivenAxleGear": {
+          "least_clearance_mm": 8.743553653232176,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        }
+      }
+    },
+    {
+      "angles_deg": [
+        0.0,
+        0,
+        0
+      ],
+      "parts": {
+        "OpenCarrier": {
+          "least_clearance_mm": 3.970123143905989,
+          "nearest": "R12DonorBonnetBeamA",
+          "overlaps_mm3": {}
+        },
+        "AxleKeeper": {
+          "least_clearance_mm": 8.946383502722076,
+          "nearest": "LocalCabPlateA",
+          "overlaps_mm3": {}
+        },
+        "YokeSeatA": {
+          "least_clearance_mm": 1.0199999999999996,
+          "nearest": "R02APivotBridge",
+          "overlaps_mm3": {}
+        },
+        "UprightMount": {
+          "least_clearance_mm": 2.4833333333332988,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        },
+        "N20": {
+          "least_clearance_mm": 3.4319171113023654,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        },
+        "VerticalPinion": {
+          "least_clearance_mm": 7.082882338583758,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        },
+        "DrivenAxleGear": {
+          "least_clearance_mm": 8.260498424141856,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        }
+      }
+    },
+    {
+      "angles_deg": [
+        7.124,
+        0,
+        0
+      ],
+      "parts": {
+        "OpenCarrier": {
+          "least_clearance_mm": 3.5996044793035984,
+          "nearest": "LocalCabPlateA",
+          "overlaps_mm3": {}
+        },
+        "AxleKeeper": {
+          "least_clearance_mm": 7.856092204105433,
+          "nearest": "R13RetainedCabA",
+          "overlaps_mm3": {}
+        },
+        "YokeSeatA": {
+          "least_clearance_mm": 0.9766075574874602,
+          "nearest": "LocalCabPlateA",
+          "overlaps_mm3": {}
+        },
+        "UprightMount": {
+          "least_clearance_mm": 1.0074313799187802,
+          "nearest": "R03BodyShellGearRelief",
+          "overlaps_mm3": {}
+        },
+        "N20": {
+          "least_clearance_mm": 1.3041833283131279,
+          "nearest": "R03BodyShellGearRelief",
+          "overlaps_mm3": {}
+        },
+        "VerticalPinion": {
+          "least_clearance_mm": 7.288473889912062,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        },
+        "DrivenAxleGear": {
+          "least_clearance_mm": 8.124586580683188,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        }
+      }
+    },
+    {
+      "angles_deg": [
+        7.274,
+        -0.7097947334967217,
+        0.0
+      ],
+      "parts": {
+        "OpenCarrier": {
+          "least_clearance_mm": 3.5640811133083705,
+          "nearest": "LocalCabPlateA",
+          "overlaps_mm3": {}
+        },
+        "AxleKeeper": {
+          "least_clearance_mm": 7.5714616934386285,
+          "nearest": "R13BonnetA",
+          "overlaps_mm3": {}
+        },
+        "YokeSeatA": {
+          "least_clearance_mm": 0.900231133481763,
+          "nearest": "LocalCabPlateA",
+          "overlaps_mm3": {}
+        },
+        "UprightMount": {
+          "least_clearance_mm": 0.9549222920651668,
+          "nearest": "R03BodyShellGearRelief",
+          "overlaps_mm3": {}
+        },
+        "N20": {
+          "least_clearance_mm": 1.2308683864954197,
+          "nearest": "R03BodyShellGearRelief",
+          "overlaps_mm3": {}
+        },
+        "VerticalPinion": {
+          "least_clearance_mm": 7.515702154178597,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        },
+        "DrivenAxleGear": {
+          "least_clearance_mm": 8.543113874795361,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        }
+      }
+    },
+    {
+      "angles_deg": [
+        7.274,
+        0.7097947334967217,
+        0.0
+      ],
+      "parts": {
+        "OpenCarrier": {
+          "least_clearance_mm": 3.480985206445599,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        },
+        "AxleKeeper": {
+          "least_clearance_mm": 8.029110888200231,
+          "nearest": "R13RetainedCabA",
+          "overlaps_mm3": {}
+        },
+        "YokeSeatA": {
+          "least_clearance_mm": 0.9754034223119135,
+          "nearest": "R02APivotBridge",
+          "overlaps_mm3": {}
+        },
+        "UprightMount": {
+          "least_clearance_mm": 0.9042230517916345,
+          "nearest": "R03BodyShellGearRelief",
+          "overlaps_mm3": {}
+        },
+        "N20": {
+          "least_clearance_mm": 1.2110008153367957,
+          "nearest": "R03BodyShellGearRelief",
+          "overlaps_mm3": {}
+        },
+        "VerticalPinion": {
+          "least_clearance_mm": 6.934843998715226,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        },
+        "DrivenAxleGear": {
+          "least_clearance_mm": 7.710443776375029,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        }
+      }
+    },
+    {
+      "angles_deg": [
+        7.475,
+        0,
+        0
+      ],
+      "parts": {
+        "OpenCarrier": {
+          "least_clearance_mm": 3.578097456869898,
+          "nearest": "LocalCabPlateA",
+          "overlaps_mm3": {}
+        },
+        "AxleKeeper": {
+          "least_clearance_mm": 7.763721663450893,
+          "nearest": "R13RetainedCabA",
+          "overlaps_mm3": {}
+        },
+        "YokeSeatA": {
+          "least_clearance_mm": 0.9912148276459594,
+          "nearest": "LocalCabPlateA",
+          "overlaps_mm3": {}
+        },
+        "UprightMount": {
+          "least_clearance_mm": 0.8278052888877345,
+          "nearest": "R03BodyShellGearRelief",
+          "overlaps_mm3": {}
+        },
+        "N20": {
+          "least_clearance_mm": 1.110201391272998,
+          "nearest": "R03BodyShellGearRelief",
+          "overlaps_mm3": {}
+        },
+        "VerticalPinion": {
+          "least_clearance_mm": 7.309211491582085,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        },
+        "DrivenAxleGear": {
+          "least_clearance_mm": 8.126488192589703,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        }
+      }
+    },
+    {
+      "angles_deg": [
+        7.625,
+        -0.7097947334967217,
+        0.0
+      ],
+      "parts": {
+        "OpenCarrier": {
+          "least_clearance_mm": 3.5419727432997457,
+          "nearest": "LocalCabPlateA",
+          "overlaps_mm3": {}
+        },
+        "AxleKeeper": {
+          "least_clearance_mm": 7.465953705240169,
+          "nearest": "R13BonnetA",
+          "overlaps_mm3": {}
+        },
+        "YokeSeatA": {
+          "least_clearance_mm": 0.9128993791493675,
+          "nearest": "LocalCabPlateA",
+          "overlaps_mm3": {}
+        },
+        "UprightMount": {
+          "least_clearance_mm": 0.775056492444008,
+          "nearest": "R03BodyShellGearRelief",
+          "overlaps_mm3": {}
+        },
+        "N20": {
+          "least_clearance_mm": 1.037486614147964,
+          "nearest": "R03BodyShellGearRelief",
+          "overlaps_mm3": {}
+        },
+        "VerticalPinion": {
+          "least_clearance_mm": 7.536564179374871,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        },
+        "DrivenAxleGear": {
+          "least_clearance_mm": 8.545212111682092,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        }
+      }
+    },
+    {
+      "angles_deg": [
+        7.625,
+        0.7097947334967217,
+        0.0
+      ],
+      "parts": {
+        "OpenCarrier": {
+          "least_clearance_mm": 3.47160370125123,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        },
+        "AxleKeeper": {
+          "least_clearance_mm": 7.9403485665700355,
+          "nearest": "R13RetainedCabA",
+          "overlaps_mm3": {}
+        },
+        "YokeSeatA": {
+          "least_clearance_mm": 0.9754034223119135,
+          "nearest": "R02APivotBridge",
+          "overlaps_mm3": {}
+        },
+        "UprightMount": {
+          "least_clearance_mm": 0.724354529146788,
+          "nearest": "R03BodyShellGearRelief",
+          "overlaps_mm3": {}
+        },
+        "N20": {
+          "least_clearance_mm": 1.016665887029923,
+          "nearest": "R03BodyShellGearRelief",
+          "overlaps_mm3": {}
+        },
+        "VerticalPinion": {
+          "least_clearance_mm": 6.949102429409715,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        },
+        "DrivenAxleGear": {
+          "least_clearance_mm": 7.712840482671038,
+          "nearest": "LocalTankPlate",
+          "overlaps_mm3": {}
+        }
+      }
+    }
+  ]
+}

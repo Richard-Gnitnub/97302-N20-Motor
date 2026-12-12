@@ -1,0 +1,28 @@
+{
+  "revision": "P03",
+  "requirements_source": "sources/P03/START_HERE.md",
+  "plates": {
+    "Bambu_Studio/97302_N20_P03_Carrier_X1C_PLA.3mf": {
+      "plate_id": "1",
+      "slice_record": "Verification/P03_Carrier_Slice_Check.json",
+      "parts": {
+        "STL/P03_Open_Carrier.stl": "OpenCarrier",
+        "STL/P03_Axle_Keeper.stl": "AxleKeeper",
+        "STL/P03_Upright_N20_Mount.stl": "UprightMount",
+        "STL/P03_A_Yoke_Seat.stl": "YokeSeatA"
+      }
+    },
+    "Bambu_Studio/97302_N20_P03_Bevel_Gears_X1C_02_PLA.3mf": {
+      "plate_id": "1",
+      "slice_record": "Verification/P03_Gear_Slice_Check.json",
+      "parts": {
+        "STL/P03_BevelPinion.stl": "MotorBevel",
+        "STL/P03_BevelAxle.stl": "AxleBevel"
+      }
+    }
+  },
+  "loose_reused_exports": {
+    "STL/Reuse_P02/R05_R02DriveACentreSliderL.stl": "R02DriveACentreSliderL",
+    "STL/Reuse_P02/R05_R02DriveACentreSliderR.stl": "R02DriveACentreSliderR"
+  }
+}

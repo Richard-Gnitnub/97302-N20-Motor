@@ -1,0 +1,392 @@
+[
+  {
+    "angles_deg": [
+      0.0,
+      0,
+      0
+    ],
+    "interference": {
+      "ExactMotor": {},
+      "UprightMount": {},
+      "OpenCarrier": {},
+      "AxleKeeper": {},
+      "YokeSeatA": {},
+      "MotorBevel": {},
+      "AxleBevel": {}
+    },
+    "clearance_mm": {
+      "ExactMotor": {
+        "shell_mm": 5.299999493360518,
+        "tank_plate_mm": 3.4319171113023654,
+        "cab_plate_mm": 15.099688341095797,
+        "connector_mm": 7.348025893830053
+      },
+      "UprightMount": {
+        "shell_mm": 4.583121207212396,
+        "tank_plate_mm": 2.4833333333332988,
+        "cab_plate_mm": 8.618149453333933,
+        "connector_mm": 8.135807000879185
+      }
+    }
+  },
+  {
+    "angles_deg": [
+      7.475,
+      0,
+      0
+    ],
+    "interference": {
+      "ExactMotor": {},
+      "UprightMount": {},
+      "OpenCarrier": {},
+      "AxleKeeper": {},
+      "YokeSeatA": {},
+      "MotorBevel": {},
+      "AxleBevel": {}
+    },
+    "clearance_mm": {
+      "ExactMotor": {
+        "shell_mm": 1.110201391272998,
+        "tank_plate_mm": 3.467172110368156,
+        "cab_plate_mm": 14.583168252643773,
+        "connector_mm": 7.638435320597005
+      },
+      "UprightMount": {
+        "shell_mm": 0.8278052888877345,
+        "tank_plate_mm": 2.1400462536438454,
+        "cab_plate_mm": 7.860765849613601,
+        "connector_mm": 8.379958207409443
+      }
+    }
+  },
+  {
+    "angles_deg": [
+      -7.475,
+      0,
+      0
+    ],
+    "interference": {
+      "ExactMotor": {},
+      "UprightMount": {},
+      "OpenCarrier": {},
+      "AxleKeeper": {},
+      "YokeSeatA": {},
+      "MotorBevel": {},
+      "AxleBevel": {}
+    },
+    "clearance_mm": {
+      "ExactMotor": {
+        "shell_mm": 1.110200386605145,
+        "tank_plate_mm": 3.468170795637982,
+        "cab_plate_mm": 13.92608851224665,
+        "connector_mm": 8.396032206303401
+      },
+      "UprightMount": {
+        "shell_mm": 0.8278052888877159,
+        "tank_plate_mm": 2.140046253643831,
+        "cab_plate_mm": 7.568674533764993,
+        "connector_mm": 9.09783376972907
+      }
+    }
+  },
+  {
+    "angles_deg": [
+      7.625,
+      -0.7097947334967217,
+      0.0
+    ],
+    "interference": {
+      "ExactMotor": {},
+      "UprightMount": {},
+      "OpenCarrier": {},
+      "AxleKeeper": {},
+      "YokeSeatA": {},
+      "MotorBevel": {},
+      "AxleBevel": {}
+    },
+    "clearance_mm": {
+      "ExactMotor": {
+        "shell_mm": 1.0374866141479657,
+        "tank_plate_mm": 3.3656978481255417,
+        "cab_plate_mm": 14.462215601700258,
+        "connector_mm": 7.616529086567175
+      },
+      "UprightMount": {
+        "shell_mm": 0.775056492444008,
+        "tank_plate_mm": 2.2398897834078846,
+        "cab_plate_mm": 7.753020407651428,
+        "connector_mm": 8.699238351608765
+      }
+    }
+  },
+  {
+    "angles_deg": [
+      7.625,
+      0.7097947334967217,
+      0.0
+    ],
+    "interference": {
+      "ExactMotor": {},
+      "UprightMount": {},
+      "OpenCarrier": {},
+      "AxleKeeper": {},
+      "YokeSeatA": {},
+      "MotorBevel": {},
+      "AxleBevel": {}
+    },
+    "clearance_mm": {
+      "ExactMotor": {
+        "shell_mm": 1.016665887029923,
+        "tank_plate_mm": 3.504561889331749,
+        "cab_plate_mm": 14.63763139156815,
+        "connector_mm": 7.619784543606826
+      },
+      "UprightMount": {
+        "shell_mm": 0.724354529146788,
+        "tank_plate_mm": 2.0244185750946713,
+        "cab_plate_mm": 7.9038750259074435,
+        "connector_mm": 8.072846319342743
+      }
+    }
+  },
+  {
+    "angles_deg": [
+      -7.625,
+      -0.7097947334967217,
+      0.0
+    ],
+    "interference": {
+      "ExactMotor": {},
+      "UprightMount": {},
+      "OpenCarrier": {},
+      "AxleKeeper": {},
+      "YokeSeatA": {},
+      "MotorBevel": {},
+      "AxleBevel": {}
+    },
+    "clearance_mm": {
+      "ExactMotor": {
+        "shell_mm": 1.0374856098286642,
+        "tank_plate_mm": 3.3656979723136264,
+        "cab_plate_mm": 13.820330985051557,
+        "connector_mm": 8.42584749284778
+      },
+      "UprightMount": {
+        "shell_mm": 0.7750564924439892,
+        "tank_plate_mm": 2.2398897834078846,
+        "cab_plate_mm": 7.498103184828249,
+        "connector_mm": 9.42468499182645
+      }
+    }
+  },
+  {
+    "angles_deg": [
+      -7.625,
+      0.7097947334967217,
+      0.0
+    ],
+    "interference": {
+      "ExactMotor": {},
+      "UprightMount": {},
+      "OpenCarrier": {},
+      "AxleKeeper": {},
+      "YokeSeatA": {},
+      "MotorBevel": {},
+      "AxleBevel": {}
+    },
+    "clearance_mm": {
+      "ExactMotor": {
+        "shell_mm": 1.0166648827106215,
+        "tank_plate_mm": 3.619964434713792,
+        "cab_plate_mm": 13.974382092311597,
+        "connector_mm": 8.428241863470404
+      },
+      "UprightMount": {
+        "shell_mm": 0.7243545291467721,
+        "tank_plate_mm": 2.0244185750946713,
+        "cab_plate_mm": 7.6026889480648405,
+        "connector_mm": 8.874667911721822
+      }
+    }
+  },
+  {
+    "angles_deg": [
+      7.124,
+      0,
+      0
+    ],
+    "interference": {
+      "ExactMotor": {},
+      "UprightMount": {},
+      "OpenCarrier": {},
+      "AxleKeeper": {},
+      "YokeSeatA": {},
+      "MotorBevel": {},
+      "AxleBevel": {}
+    },
+    "clearance_mm": {
+      "ExactMotor": {
+        "shell_mm": 1.3041833283131297,
+        "tank_plate_mm": 3.4699560894190227,
+        "cab_plate_mm": 14.663068657293014,
+        "connector_mm": 7.639568343574584
+      },
+      "UprightMount": {
+        "shell_mm": 1.0074313799187802,
+        "tank_plate_mm": 2.1431696402209965,
+        "cab_plate_mm": 7.940509483379262,
+        "connector_mm": 8.380876072836223
+      }
+    }
+  },
+  {
+    "angles_deg": [
+      -7.124,
+      0,
+      0
+    ],
+    "interference": {
+      "ExactMotor": {},
+      "UprightMount": {},
+      "OpenCarrier": {},
+      "AxleKeeper": {},
+      "YokeSeatA": {},
+      "MotorBevel": {},
+      "AxleBevel": {}
+    },
+    "clearance_mm": {
+      "ExactMotor": {
+        "shell_mm": 1.3041823228565903,
+        "tank_plate_mm": 3.4699561990107273,
+        "cab_plate_mm": 13.978470160859242,
+        "connector_mm": 8.292196235868007
+      },
+      "UprightMount": {
+        "shell_mm": 1.0074313799187704,
+        "tank_plate_mm": 2.1431696402209894,
+        "cab_plate_mm": 7.615267431085973,
+        "connector_mm": 8.996459482303006
+      }
+    }
+  },
+  {
+    "angles_deg": [
+      7.274,
+      -0.7097947334967217,
+      0.0
+    ],
+    "interference": {
+      "ExactMotor": {},
+      "UprightMount": {},
+      "OpenCarrier": {},
+      "AxleKeeper": {},
+      "YokeSeatA": {},
+      "MotorBevel": {},
+      "AxleBevel": {}
+    },
+    "clearance_mm": {
+      "ExactMotor": {
+        "shell_mm": 1.2308683864954197,
+        "tank_plate_mm": 3.3671642164071747,
+        "cab_plate_mm": 14.542156632877141,
+        "connector_mm": 7.618313742669596
+      },
+      "UprightMount": {
+        "shell_mm": 0.9549222920651668,
+        "tank_plate_mm": 2.242545217138141,
+        "cab_plate_mm": 7.832331318498608,
+        "connector_mm": 8.700648632026702
+      }
+    }
+  },
+  {
+    "angles_deg": [
+      7.274,
+      0.7097947334967217,
+      0.0
+    ],
+    "interference": {
+      "ExactMotor": {},
+      "UprightMount": {},
+      "OpenCarrier": {},
+      "AxleKeeper": {},
+      "YokeSeatA": {},
+      "MotorBevel": {},
+      "AxleBevel": {}
+    },
+    "clearance_mm": {
+      "ExactMotor": {
+        "shell_mm": 1.2110008153367975,
+        "tank_plate_mm": 3.516505939699014,
+        "cab_plate_mm": 14.717370925212364,
+        "connector_mm": 7.621569336662581
+      },
+      "UprightMount": {
+        "shell_mm": 0.9042230517916345,
+        "tank_plate_mm": 2.0269016773013604,
+        "cab_plate_mm": 7.9839417115691225,
+        "connector_mm": 8.074329131397878
+      }
+    }
+  },
+  {
+    "angles_deg": [
+      -7.274,
+      -0.7097947334967217,
+      0.0
+    ],
+    "interference": {
+      "ExactMotor": {},
+      "UprightMount": {},
+      "OpenCarrier": {},
+      "AxleKeeper": {},
+      "YokeSeatA": {},
+      "MotorBevel": {},
+      "AxleBevel": {}
+    },
+    "clearance_mm": {
+      "ExactMotor": {
+        "shell_mm": 1.2308673813713185,
+        "tank_plate_mm": 3.367164334918994,
+        "cab_plate_mm": 13.872622657526447,
+        "connector_mm": 8.319802893110598
+      },
+      "UprightMount": {
+        "shell_mm": 0.9549222920651614,
+        "tank_plate_mm": 2.242545217138134,
+        "cab_plate_mm": 7.544159934243415,
+        "connector_mm": 9.325062732835589
+      }
+    }
+  },
+  {
+    "angles_deg": [
+      -7.274,
+      0.7097947334967217,
+      0.0
+    ],
+    "interference": {
+      "ExactMotor": {},
+      "UprightMount": {},
+      "OpenCarrier": {},
+      "AxleKeeper": {},
+      "YokeSeatA": {},
+      "MotorBevel": {},
+      "AxleBevel": {}
+    },
+    "clearance_mm": {
+      "ExactMotor": {
+        "shell_mm": 1.2109998102126962,
+        "tank_plate_mm": 3.6211521366708443,
+        "cab_plate_mm": 14.026599646127837,
+        "connector_mm": 8.32225244620464
+      },
+      "UprightMount": {
+        "shell_mm": 0.9042230517916263,
+        "tank_plate_mm": 2.0269016773013533,
+        "cab_plate_mm": 7.650117000212389,
+        "connector_mm": 8.767614087583464
+      }
+    }
+  }
+]

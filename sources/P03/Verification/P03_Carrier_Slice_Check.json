@@ -1,0 +1,69 @@
+{
+  "project": "97302_N20_P03_Carrier_X1C_PLA.3mf",
+  "project_sha256": "22dfdc15bb6e84079a8d20edbbe15e5a780c086ee109bb6db715a4a874e10163",
+  "slicer_version": "02.09.02.62",
+  "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+  "filament": "Bambu PLA Basic @BBL X1C",
+  "process": "0.12mm 97302 Functional PLA X1C 0.4 R01",
+  "layer_height_mm": 0.12,
+  "first_layer_height_mm": 0.2,
+  "wall_generator": "arachne",
+  "supports_enabled": false,
+  "brim": "no_brim",
+  "elephant_foot_compensation_mm": 0.1,
+  "estimated_print_time": "1h 0m 35s",
+  "estimated_filament_g": 7.11,
+  "layer_count": 115,
+  "slicer_validity": "Success.",
+  "models": [
+    "P03_A_Yoke_Seat.stl",
+    "P03_Axle_Keeper.stl",
+    "P03_Open_Carrier.stl",
+    "P03_Upright_N20_Mount.stl"
+  ],
+  "print_instances_per_layer_count": {
+    "P03_Upright_N20_Mount.stl": 59,
+    "P03_Open_Carrier.stl": 52,
+    "P03_Axle_Keeper.stl": 35,
+    "P03_A_Yoke_Seat.stl": 115
+  },
+  "paths_requiring_inspection": {
+    "Floating vertical shell": {
+      "layer_count": 1,
+      "min_z_mm": 2.36,
+      "max_z_mm": 2.36,
+      "all_layer_z_mm": [
+        2.36
+      ],
+      "models": [
+        "P03_Upright_N20_Mount.stl"
+      ]
+    },
+    "Overhang wall": {
+      "layer_count": 3,
+      "min_z_mm": 3.2,
+      "max_z_mm": 4.4,
+      "all_layer_z_mm": [
+        3.2,
+        3.8,
+        4.4
+      ],
+      "models": [
+        "P03_Open_Carrier.stl",
+        "P03_Upright_N20_Mount.stl"
+      ]
+    }
+  },
+  "flagged_layer_connectivity": {
+    "actual_model_extrusion_layers_audited": 4,
+    "method": "Buffer Bambu Studio model extrusion paths by their local half-width and compare each connected deposition component in the flagged layers to deposition on the immediately preceding layer.",
+    "layers_with_no_preceding_deposition_overlap": [],
+    "scope": "Nominal layer contact check. Fit and overhang finish need physical inspection."
+  },
+  "input_stl_sha256": {
+    "P03_A_Yoke_Seat.stl": "a50a485ab85c15490f0ff7087176af074c9c2bb3c3ca5fc313e2fd4ec6aa3d6d",
+    "P03_Axle_Keeper.stl": "6e056cc1050d324ceeb407db005aee9a6a1561404cd44ba2746f0ecae5db65e6",
+    "P03_Open_Carrier.stl": "8001cb69b7aa67e4f3945aa0841468b55530157c4858abdbcb9a86fe22200826",
+    "P03_Upright_N20_Mount.stl": "1284846cfb83be2f3db28f27513268d78f6361387c411a645e3eefd52b9e92c0"
+  }
+}

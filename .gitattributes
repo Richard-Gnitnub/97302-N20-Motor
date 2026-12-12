@@ -1,0 +1,5 @@
+# The P03 import preserves every archive member byte-for-byte.
+sources/P03/** -text
+*.FCStd binary
+*.3mf binary
+*.stl binary
