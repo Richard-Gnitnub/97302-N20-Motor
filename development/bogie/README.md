@@ -12,7 +12,9 @@
 
 ## Development order
 
-Use the [P03 first-run notes](../../sources/P03/START_HERE.md) for the chassis print trial. R01 holds the P03 geometry in the new module structure as a common reference. The [insulated wheelset study](../wheelset/README.md) is a separate candidate for the free outer axle. Once that wheelset is qualified, the centre and driven variants can be developed against their existing slider and bevel interfaces.
+For the next CAD task, use the [insulated free-outer wheelset study](../wheelset/README.md) to prepare separate tyre-to-centre and centre-to-axle fit specimens using the measured tyre bore, axle stock and intended print process. Qualify the free outer wheelset before developing centre and driven variants against their slider and bevel interfaces.
+
+For the existing P03 chassis, use the [first-run notes](../../sources/P03/START_HERE.md) and record the bench trial in the [trial sheets](../../docs/TRIAL_RECORDS.md). Both physical trials remain open. Loaded fit still needs body attachments and service wiring. Use the [project profile](../../.agents/skills/PROJECT_PROFILE.md) to select the editable model and check. Update this section with the resulting revision and files, checks completed, open issues and next action.
 
 R01 contains native solids copied from the delivered model for review. Use the source assembly for the original editable P03 features. Toggle **Installed body references** and **Pickups and wiring (routing witnesses)** in the model tree to see the nominal installed routes. Verify the supplied model or build a fresh copy under `reports/` with the native FreeCAD runtime.
 

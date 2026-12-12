@@ -2,6 +2,8 @@
 
 P03 is the candidate baseline for the OO Bogie A upright N20 drive. Owner approval and physical qualification are pending.
 
+For modelling, start with the [project profile](.agents/skills/PROJECT_PROFILE.md) and the [current development order](development/bogie/README.md#development-order).
+
 | Review item | File |
 | --- | --- |
 | Native assembly | [Open in FreeCAD](sources/P03/97302_N20_Bogie_A_P03.FCStd). Show **04 · 97302 body, split-plate and flex routing witness** in the model tree to see the installed fit. The delivery contains one FCStd, with the bogie in the **Carrier**, **Drive** and **Wheels** groups. |
