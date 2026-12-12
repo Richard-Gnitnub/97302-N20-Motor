@@ -50,7 +50,7 @@ jobs:
           assert Part.OCC_VERSION == "7.8.1"
           assert sys.version_info[:3] == (3, 13, 16)
           ' 2>&1 | tee "$REPORT_DIRECTORY/runtime-version.log"
-      - name: Check P03 source, native CAD and manufacturing inventory
+      - name: Check P03 baseline and R01 contract
         shell: bash
         run: python scripts/run_regression.py "$REPORT_DIRECTORY"
       - name: Retain commit-bound reports

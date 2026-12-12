@@ -1,4 +1,4 @@
-"""Run the P03 regression and retain the evidence for the exact checkout."""
+"""Run the P03 and R01 regressions and retain evidence for the exact checkout."""
 
 import argparse
 from datetime import datetime, timezone
@@ -17,7 +17,10 @@ SOURCE = ROOT / "sources/P03"
 MANIFEST = ROOT / "sources/P03-manifest.json"
 ASSEMBLY = SOURCE / "97302_N20_Bogie_A_P03.FCStd"
 MANUFACTURING = ROOT / "baselines/P03/manufacturing.json"
-REPORTS = ("source.json", "cad.json", "cad.log", "manufacturing.json", "traceability.json", "regression.json")
+REPORTS = (
+    "source.json", "cad.json", "cad.log", "manufacturing.json", "traceability.json",
+    "r01.json", "r01.log", "regression.json",
+)
 
 
 def git(*arguments):
@@ -71,6 +74,21 @@ def verify_traceability(cad, manufacturing):
     }
 
 
+def verify_r01(report_directory):
+    report = report_directory / "r01.json"
+    log = report_directory / "r01.log"
+    with log.open("w") as output:
+        process = subprocess.run(
+            ["bash", "scripts/verify_r01_offline.sh", str(ROOT), str(report)],
+            cwd=ROOT, stdout=output, stderr=subprocess.STDOUT, timeout=300,
+        )
+    result = read_json(report) if report.is_file() else {"error": "Offline verifier produced no R01 report"}
+    if process.returncode != 0 or result.get("status") != "PASS":
+        result["status"] = "FAIL"
+        print(f"R01 verification failed. See {log.name} and {report.name}.", file=sys.stderr)
+    return {**result, "return_code": process.returncode, "log": log.name}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output_directory", type=Path)
@@ -108,8 +126,9 @@ def main():
         cad = {"status": "BLOCKED", "error": "P03 source integrity failed before native loading"}
     manufacturing = report_check(lambda: verify_manufacturing(SOURCE, read_json(MANUFACTURING)))
     traceability = verify_traceability(cad, manufacturing)
+    r01 = report_check(lambda: verify_r01(directory))
     for name, result in {"source": source, "cad": cad, "manufacturing": manufacturing,
-                         "traceability": traceability}.items():
+                         "traceability": traceability, "r01": r01}.items():
         path = directory / f"{name}.json"
         write_report(path, result, commit)
         summary["checks"][name] = {"status": result["status"], "report": path.name}
