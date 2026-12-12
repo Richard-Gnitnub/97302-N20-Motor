@@ -11,6 +11,7 @@ P03 is the candidate baseline for the OO Bogie A upright N20 drive. Owner approv
 | Fit-trial instructions | [P03 print and first-run notes](sources/P03/START_HERE.md) |
 | Baseline identity | [Archive and file manifest](sources/P03-manifest.json) |
 | Engineering evidence | [Interface traceability and physical trial status](docs/P03_TRACEABILITY.md) |
+| Chassis design research | [PenBits sprung diesel bogies](docs/BOGIE_CHASSIS_RESEARCH.md) |
 
 ## Run the regression
 
