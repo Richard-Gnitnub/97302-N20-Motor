@@ -13,6 +13,11 @@ P03 is the candidate baseline for the OO Bogie A upright N20 drive. Owner approv
 | Engineering evidence | [Interface traceability and physical trial status](docs/P03_TRACEABILITY.md) |
 | Chassis design research | [PenBits sprung diesel bogies](docs/BOGIE_CHASSIS_RESEARCH.md) |
 
+## Development
+
+- [Modular bogie assembly](development/bogie/README.md) with separate subframe, bolster, complete wheelsets, drive unit and pickups.
+- [Insulated wheelset R01](development/wheelset/README.md) with a steel tyre, printed centre and brass axle.
+
 ## Run the regression
 
 Use PyCharm with the project's `.venv/bin/python` interpreter (CPython 3.12.3). The regression uses the pinned native FreeCAD runtime for CAD imports. [Runtime setup](docs/FREECAD_RUNTIME.md)
