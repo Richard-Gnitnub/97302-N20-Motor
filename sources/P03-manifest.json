@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "baseline": {
+    "revision": "P03",
+    "status": "candidate",
+    "owner_approval": "undocumented"
+  },
+  "archive": {
+    "name": "97302_N20_Bogie_A_P03_Installed_Prototype.zip",
+    "local_filename": "97302_N20_Bogie_A_P03_Installed_Prototype.zip",
+    "source_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-50e25de2fd10819192341b39be07ccf0_70bf8b2512dc8191ac3bdbde9b4d5fe7&account_id=personal",
+    "bytes": 6219024,
+    "sha256": "cc813dc6c9fc3d116380dd426dc8244b1831543cab4b76467e3541dbd1175dc4",
+    "crc_check": "PASS"
+  },
+  "files": [
+    {
+      "path": "97302_N20_Bogie_A_P03.FCStd",
+      "bytes": 3558311,
+      "sha256": "e0d380c06cb1e33e89758847862be2195d259aaf24f9465c4288930d692bbbae"
+    },
+    {
+      "path": "Bambu_Studio/97302_N20_P03_Bevel_Gears_X1C_02_PLA.3mf",
+      "bytes": 386706,
+      "sha256": "215cd41866cdb020b1ed3a98d206db4a3aab6b4410c073b6196ea5ebf0cbfe01"
+    },
+    {
+      "path": "Bambu_Studio/97302_N20_P03_Carrier_X1C_PLA.3mf",
+      "bytes": 1554902,
+      "sha256": "22dfdc15bb6e84079a8d20edbbe15e5a780c086ee109bb6db715a4a874e10163"
+    },
+    {
+      "path": "Open_P03.FCMacro",
+      "bytes": 326,
+      "sha256": "83c6bef7ffe8587aa684043cf5aecbe1c144b02f93b2f97ceb767b9e39dec6aa"
+    },
+    {
+      "path": "P03_Assembly_Verification.json",
+      "bytes": 20278,
+      "sha256": "12366efb055204cd8d5a347bf66cb1b125ccb499fcb8cc0aa47be99cfdba8329"
+    },
+    {
+      "path": "P03_Installed_Layout.png",
+      "bytes": 271492,
+      "sha256": "04697d87db2deef3183f3b93b1ff420bcacc59f50d13c86668692c03d27b18b4"
+    },
+    {
+      "path": "START_HERE.md",
+      "bytes": 4845,
+      "sha256": "d52fb18acf24a273f7e88bd96d2f1a1a83a4b5dcdc0cbc52ab172d1f1e2f64ff"
+    },
+    {
+      "path": "STL/P03_A_Yoke_Seat.stl",
+      "bytes": 196684,
+      "sha256": "a50a485ab85c15490f0ff7087176af074c9c2bb3c3ca5fc313e2fd4ec6aa3d6d"
+    },
+    {
+      "path": "STL/P03_Axle_Keeper.stl",
+      "bytes": 289884,
+      "sha256": "6e056cc1050d324ceeb407db005aee9a6a1561404cd44ba2746f0ecae5db65e6"
+    },
+    {
+      "path": "STL/P03_BevelAxle.stl",
+      "bytes": 264484,
+      "sha256": "b6d5ae821a453f144049e6ef786c56294b3a63a7dae9dd4d3a8229c1074e5f6c"
+    },
+    {
+      "path": "STL/P03_BevelPinion.stl",
+      "bytes": 271284,
+      "sha256": "2e690d58ccfc2c65f1e557bc3b7cf59971c5d0023de86ad0f4a11566ebc8a780"
+    },
+    {
+      "path": "STL/P03_Open_Carrier.stl",
+      "bytes": 484084,
+      "sha256": "8001cb69b7aa67e4f3945aa0841468b55530157c4858abdbcb9a86fe22200826"
+    },
+    {
+      "path": "STL/P03_Upright_N20_Mount.stl",
+      "bytes": 129284,
+      "sha256": "1284846cfb83be2f3db28f27513268d78f6361387c411a645e3eefd52b9e92c0"
+    },
+    {
+      "path": "STL/Reuse_P02/R05_R02DriveACentreSliderL.stl",
+      "bytes": 42884,
+      "sha256": "2901ae1b5199aefca52fdc1abe29bb971a5c0a45cfae0b1d342f2738234d1510"
+    },
+    {
+      "path": "STL/Reuse_P02/R05_R02DriveACentreSliderR.stl",
+      "bytes": 42884,
+      "sha256": "058eaf1990de2e6d40a8419aa07d6368deb69c950e532050d351e9347dde7970"
+    },
+    {
+      "path": "Verification/P03_Bevel_Mesh_Check.json",
+      "bytes": 821,
+      "sha256": "1fc254c33c57215c705ce3a68f3f30990c85c11d827e3b6832ed95f492ae499e"
+    },
+    {
+      "path": "Verification/P03_Carrier_Slice_Check.json",
+      "bytes": 2318,
+      "sha256": "7e89a8f4b5da5575d58a9f4d1685f9816d7fa88460e79076b6725daafb9ed4e6"
+    },
+    {
+      "path": "Verification/P03_Gear_Slice_Check.json",
+      "bytes": 10229,
+      "sha256": "e9b4f9114075955488342ae07be1d75c887e8ba65027f92379d8a89c6eba2559"
+    },
+    {
+      "path": "Verification/P03_Pickup_Clearance.json",
+      "bytes": 24499,
+      "sha256": "630e08fdc4a02709e893c37d5fa99161d8d3efe4109a948fd9e83f7fe19f1c5f"
+    },
+    {
+      "path": "Verification/P03_Saved_Model_Sweep.json",
+      "bytes": 9179,
+      "sha256": "48698c7bd53a391471c7f633254813ec577996eb623f238a284b211473bf4804"
+    },
+    {
+      "path": "bevel_gears.py",
+      "bytes": 13177,
+      "sha256": "cd5093b759db6486b4b25c96d51ec868e2879c9c3b730a0b4a61d6a1d7c40836"
+    },
+    {
+      "path": "editable_bevel.py",
+      "bytes": 2411,
+      "sha256": "238c1b5471c51b4377200470d41e10f8e51a7e11e9833eaf32d351ed6834ae71"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "gear_definition": {
+    "pinion_teeth": 15,
+    "axle_teeth": 18,
+    "ratio": 1.2,
+    "module_mm": 0.5,
+    "pressure_angle_deg": 20.0,
+    "tooth_cone_radial_width_mm": 1.75,
+    "addendum_factor": 0.75,
+    "tooth_thinning_at_large_end_mm": 0.035
+  },
+  "test": {
+    "pinion_phases_deg": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "reported_intersection_mm3": 0.0,
+    "pairwise_checks": 39,
+    "driven_axle_offset_mm_to_minimum_sampled_clearance_mm": {
+      "-0.03": 0.01211,
+      "0.00": 0.023063,
+      "+0.03": 0.028185
+    }
+  },
+  "prior_0_4_gear_slice": "Missing at least some tooth toe tips on both gears",
+  "confirmed_scope": "Nominal CAD, no qualification of printed tooth tolerance, running or wear"
+}

@@ -1,0 +1,303 @@
+{
+  "project": "97302_N20_P03_Bevel_Gears_X1C_02_PLA.3mf",
+  "project_sha256": "215cd41866cdb020b1ed3a98d206db4a3aab6b4410c073b6196ea5ebf0cbfe01",
+  "slicer_version": "02.09.02.62",
+  "printer": "Bambu Lab X1 Carbon 0.2 nozzle",
+  "filament": "Bambu PLA Basic @BBL X1C 0.2 nozzle",
+  "process": "0.08mm Standard @BBL X1C 0.2 nozzle",
+  "layer_height_mm": 0.08,
+  "first_layer_height_mm": 0.1,
+  "wall_generator": "arachne",
+  "supports_enabled": false,
+  "brim": "no_brim",
+  "elephant_foot_compensation_mm": 0.03,
+  "estimated_print_time": "29m 3s",
+  "estimated_filament_g": 0.5,
+  "layer_count": 62,
+  "slicer_validity": "Success.",
+  "models": [
+    "P03_BevelAxle.stl",
+    "P03_BevelPinion.stl"
+  ],
+  "print_instances_per_layer_count": {
+    "P03_BevelAxle.stl": 17,
+    "P03_BevelPinion.stl": 62
+  },
+  "paths_requiring_inspection": {
+    "Overhang wall": {
+      "layer_count": 1,
+      "min_z_mm": 3.06,
+      "max_z_mm": 3.06,
+      "all_layer_z_mm": [
+        3.06
+      ],
+      "models": [
+        "P03_BevelPinion.stl"
+      ]
+    }
+  },
+  "bevel_gear_radial_audit": {
+    "tooth_face_layers": {
+      "P03_BevelAxle.stl": [
+        {
+          "z_mm": 0.1,
+          "cad_teeth": 18,
+          "tip_rays_within_0p15_mm_of_cad": 18,
+          "open_mid_depth_gap_rays": 18,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0443
+        },
+        {
+          "z_mm": 0.18,
+          "cad_teeth": 18,
+          "tip_rays_within_0p15_mm_of_cad": 18,
+          "open_mid_depth_gap_rays": 18,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0127
+        },
+        {
+          "z_mm": 0.26,
+          "cad_teeth": 18,
+          "tip_rays_within_0p15_mm_of_cad": 18,
+          "open_mid_depth_gap_rays": 18,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0145
+        },
+        {
+          "z_mm": 0.34,
+          "cad_teeth": 18,
+          "tip_rays_within_0p15_mm_of_cad": 18,
+          "open_mid_depth_gap_rays": 18,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0141
+        },
+        {
+          "z_mm": 0.42,
+          "cad_teeth": 18,
+          "tip_rays_within_0p15_mm_of_cad": 18,
+          "open_mid_depth_gap_rays": 18,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0055
+        },
+        {
+          "z_mm": 0.5,
+          "cad_teeth": 18,
+          "tip_rays_within_0p15_mm_of_cad": 18,
+          "open_mid_depth_gap_rays": 18,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0057
+        },
+        {
+          "z_mm": 0.58,
+          "cad_teeth": 18,
+          "tip_rays_within_0p15_mm_of_cad": 18,
+          "open_mid_depth_gap_rays": 18,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0054
+        },
+        {
+          "z_mm": 0.66,
+          "cad_teeth": 18,
+          "tip_rays_within_0p15_mm_of_cad": 18,
+          "open_mid_depth_gap_rays": 18,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0051
+        },
+        {
+          "z_mm": 0.74,
+          "cad_teeth": 18,
+          "tip_rays_within_0p15_mm_of_cad": 18,
+          "open_mid_depth_gap_rays": 18,
+          "largest_tooth_tip_radial_shortfall_mm": 0.005
+        },
+        {
+          "z_mm": 0.82,
+          "cad_teeth": 18,
+          "tip_rays_within_0p15_mm_of_cad": 18,
+          "open_mid_depth_gap_rays": 18,
+          "largest_tooth_tip_radial_shortfall_mm": 0.005
+        },
+        {
+          "z_mm": 0.9,
+          "cad_teeth": 18,
+          "tip_rays_within_0p15_mm_of_cad": 18,
+          "open_mid_depth_gap_rays": 18,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0048
+        }
+      ],
+      "P03_BevelPinion.stl": [
+        {
+          "z_mm": 3.22,
+          "cad_teeth": 15,
+          "tip_rays_within_0p15_mm_of_cad": 15,
+          "open_mid_depth_gap_rays": 15,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0248
+        },
+        {
+          "z_mm": 3.3,
+          "cad_teeth": 15,
+          "tip_rays_within_0p15_mm_of_cad": 15,
+          "open_mid_depth_gap_rays": 15,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0293
+        },
+        {
+          "z_mm": 3.38,
+          "cad_teeth": 15,
+          "tip_rays_within_0p15_mm_of_cad": 15,
+          "open_mid_depth_gap_rays": 15,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0198
+        },
+        {
+          "z_mm": 3.46,
+          "cad_teeth": 15,
+          "tip_rays_within_0p15_mm_of_cad": 15,
+          "open_mid_depth_gap_rays": 15,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0132
+        },
+        {
+          "z_mm": 3.54,
+          "cad_teeth": 15,
+          "tip_rays_within_0p15_mm_of_cad": 15,
+          "open_mid_depth_gap_rays": 15,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0078
+        },
+        {
+          "z_mm": 3.62,
+          "cad_teeth": 15,
+          "tip_rays_within_0p15_mm_of_cad": 15,
+          "open_mid_depth_gap_rays": 15,
+          "largest_tooth_tip_radial_shortfall_mm": 0.006
+        },
+        {
+          "z_mm": 3.7,
+          "cad_teeth": 15,
+          "tip_rays_within_0p15_mm_of_cad": 15,
+          "open_mid_depth_gap_rays": 15,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0057
+        },
+        {
+          "z_mm": 3.78,
+          "cad_teeth": 15,
+          "tip_rays_within_0p15_mm_of_cad": 15,
+          "open_mid_depth_gap_rays": 15,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0058
+        },
+        {
+          "z_mm": 3.86,
+          "cad_teeth": 15,
+          "tip_rays_within_0p15_mm_of_cad": 15,
+          "open_mid_depth_gap_rays": 15,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0056
+        },
+        {
+          "z_mm": 3.94,
+          "cad_teeth": 15,
+          "tip_rays_within_0p15_mm_of_cad": 15,
+          "open_mid_depth_gap_rays": 15,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0055
+        },
+        {
+          "z_mm": 4.02,
+          "cad_teeth": 15,
+          "tip_rays_within_0p15_mm_of_cad": 15,
+          "open_mid_depth_gap_rays": 15,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0055
+        },
+        {
+          "z_mm": 4.1,
+          "cad_teeth": 15,
+          "tip_rays_within_0p15_mm_of_cad": 15,
+          "open_mid_depth_gap_rays": 15,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0052
+        },
+        {
+          "z_mm": 4.18,
+          "cad_teeth": 15,
+          "tip_rays_within_0p15_mm_of_cad": 15,
+          "open_mid_depth_gap_rays": 15,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0053
+        },
+        {
+          "z_mm": 4.26,
+          "cad_teeth": 15,
+          "tip_rays_within_0p15_mm_of_cad": 15,
+          "open_mid_depth_gap_rays": 15,
+          "largest_tooth_tip_radial_shortfall_mm": 0.005
+        },
+        {
+          "z_mm": 4.34,
+          "cad_teeth": 15,
+          "tip_rays_within_0p15_mm_of_cad": 15,
+          "open_mid_depth_gap_rays": 15,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0053
+        },
+        {
+          "z_mm": 4.42,
+          "cad_teeth": 15,
+          "tip_rays_within_0p15_mm_of_cad": 15,
+          "open_mid_depth_gap_rays": 15,
+          "largest_tooth_tip_radial_shortfall_mm": 0.005
+        },
+        {
+          "z_mm": 4.5,
+          "cad_teeth": 15,
+          "tip_rays_within_0p15_mm_of_cad": 15,
+          "open_mid_depth_gap_rays": 15,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0048
+        },
+        {
+          "z_mm": 4.58,
+          "cad_teeth": 15,
+          "tip_rays_within_0p15_mm_of_cad": 15,
+          "open_mid_depth_gap_rays": 15,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0046
+        },
+        {
+          "z_mm": 4.66,
+          "cad_teeth": 15,
+          "tip_rays_within_0p15_mm_of_cad": 15,
+          "open_mid_depth_gap_rays": 15,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0045
+        },
+        {
+          "z_mm": 4.74,
+          "cad_teeth": 15,
+          "tip_rays_within_0p15_mm_of_cad": 15,
+          "open_mid_depth_gap_rays": 15,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0043
+        },
+        {
+          "z_mm": 4.82,
+          "cad_teeth": 15,
+          "tip_rays_within_0p15_mm_of_cad": 15,
+          "open_mid_depth_gap_rays": 15,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0043
+        },
+        {
+          "z_mm": 4.9,
+          "cad_teeth": 15,
+          "tip_rays_within_0p15_mm_of_cad": 15,
+          "open_mid_depth_gap_rays": 15,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0054
+        },
+        {
+          "z_mm": 4.98,
+          "cad_teeth": 15,
+          "tip_rays_within_0p15_mm_of_cad": 15,
+          "open_mid_depth_gap_rays": 15,
+          "largest_tooth_tip_radial_shortfall_mm": 0.0039
+        }
+      ]
+    },
+    "method": "At each printed tooth-face layer, intersect the archived solid triangles at slicer mid-layer height. Count deposited tooth-tip rays with a maximum allowed 0.15 mm radial shortfall from CAD, and gap-centre rays with more than 0.015 mm distance to the buffered model extrusion. Exclude smooth hub and low-amplitude end-transition sections.",
+    "tooth_scope": "A radial path check measures shape resolution. It leaves flank quality, mesh, wear and strength for the print trial."
+  },
+  "flagged_layer_connectivity": {
+    "actual_model_extrusion_layers_audited": 1,
+    "method": "Buffer Bambu Studio model extrusion paths by their local half-width and compare each connected deposition component in the flagged layers to deposition on the immediately preceding layer.",
+    "layers_with_no_preceding_deposition_overlap": [],
+    "scope": "Nominal layer contact check. Fit and overhang finish need physical inspection."
+  },
+  "input_stl_sha256": {
+    "P03_BevelAxle.stl": "b6d5ae821a453f144049e6ef786c56294b3a63a7dae9dd4d3a8229c1074e5f6c",
+    "P03_BevelPinion.stl": "2e690d58ccfc2c65f1e557bc3b7cf59971c5d0023de86ad0f4a11566ebc8a780"
+  },
+  "all_layer_connectivity": {
+    "actual_model_extrusion_layers_audited": 61,
+    "method": "Buffer Bambu Studio model extrusion paths by their local half-width and compare each connected deposition component in every non-first print layer to deposition on the immediately preceding layer.",
+    "layers_with_no_preceding_deposition_overlap": [],
+    "scope": "Nominal layer contact check. Fit and overhang finish need physical inspection."
+  }
+}
