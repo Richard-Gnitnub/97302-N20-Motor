@@ -50,7 +50,8 @@ run_docker() {
 
     docker run --rm --pull never --network none --read-only --cap-drop ALL \
         --security-opt no-new-privileges --user "$uid:$gid" --pids-limit 128 \
-        --tmpfs /tmp:rw,nosuid,nodev,mode=1777 --workdir /policy \
+        --tmpfs /tmp:rw,exec,nosuid,nodev,mode=1777 \
+        --tmpfs /home/verification:rw,nosuid,nodev,mode=1777 --workdir /policy \
         --env HOME=/home/verification --env PATH=/usr/bin:/bin --env LANG=C.UTF-8 \
         --mount type=bind,src=/usr,dst=/usr,readonly \
         --mount type=bind,src=/var/lib/flatpak,dst=/var/lib/flatpak,readonly \
