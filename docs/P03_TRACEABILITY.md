@@ -16,6 +16,8 @@ FreeCAD entries below use internal object names from the [installed assembly](..
 
 In the bearing names, `L/R` denotes the two separate left and right objects. The six P03 STL names map to the [stock exports](../sources/P03/STL/) and their live build items.
 
+For research on bearing guidance, suspension load paths and drive articulation, see [Bogie chassis design research](BOGIE_CHASSIS_RESEARCH.md).
+
 ## CAD evidence
 
 - The initial regression reopens the exact delivered assembly with the supplied custom bevel proxy and checks the assembly groups, gear links and selected geometry. Its reports identify the tested commit and candidate source.
