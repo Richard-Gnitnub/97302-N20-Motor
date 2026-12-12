@@ -1,0 +1,63 @@
+name: N20 bogie regression
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  n20-bogie-regression:
+    name: n20-bogie-regression
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      TESTED_COMMIT: ${{ github.event.pull_request.head.sha || github.sha }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ env.TESTED_COMMIT }}
+          persist-credentials: false
+      - name: Record the tested commit
+        shell: bash
+        run: |
+          reports="$RUNNER_TEMP/n20-bogie-regression"
+          mkdir -p "$reports"
+          git rev-parse HEAD > "$reports/tested-commit.txt"
+          test "$(cat "$reports/tested-commit.txt")" = "$TESTED_COMMIT"
+          printf 'REPORT_DIRECTORY=%s\n' "$reports" >> "$GITHUB_ENV"
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12.3'
+      - name: Install and verify the pinned FreeCAD runtime
+        shell: bash
+        run: |
+          bash scripts/install_ci_runtime.sh 2>&1 | tee "$REPORT_DIRECTORY/runtime-install.log"
+          bash scripts/freecad_runtime.sh -c '
+          import FreeCAD, Part, sys
+          version = FreeCAD.Version()
+          print(version, Part.OCC_VERSION, sys.version)
+          assert version[3] == "45039 (Git)"
+          assert version[7] == "4fd3bf320d9566a27e60069fc8387448aaa3a094"
+          assert Part.OCC_VERSION == "7.8.1"
+          assert sys.version_info[:3] == (3, 13, 16)
+          ' 2>&1 | tee "$REPORT_DIRECTORY/runtime-version.log"
+      - name: Check P03 source, native CAD and manufacturing inventory
+        shell: bash
+        run: python scripts/run_regression.py "$REPORT_DIRECTORY"
+      - name: Retain commit-bound reports
+        if: ${{ always() }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: n20-bogie-regression-${{ env.TESTED_COMMIT }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/n20-bogie-regression/
+          if-no-files-found: warn
+          retention-days: 30
