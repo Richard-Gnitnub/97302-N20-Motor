@@ -1,0 +1,92 @@
+name: Trusted R01 merge review
+
+on:
+  workflow_dispatch:
+    inputs:
+      pull_request:
+        description: Open pull request number targeting main
+        required: true
+        type: string
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  trusted-r01-review:
+    name: trusted-r01-review
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Check out reviewed policy
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Select and fetch the exact prospective merge
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ inputs.pull_request }}
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          [[ "$PR_NUMBER" =~ ^[1-9][0-9]*$ ]]
+          evidence="$RUNNER_TEMP/r01-evidence"
+          mkdir -p "$evidence"
+          identity=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER" --jq \
+            'select(.state == "open" and .base.ref == "main") | [.base.sha, .head.sha, .merge_commit_sha] | @tsv')
+          read -r base head merge <<< "$identity"
+          [[ "$base" == "$GITHUB_SHA" && "$head" =~ ^[0-9a-f]{40}$ && "$merge" =~ ^[0-9a-f]{40}$ ]]
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' \
+            fetch --no-tags --no-recurse-submodules --depth=2 origin "refs/pull/$PR_NUMBER/merge"
+          [[ "$(git rev-parse 'FETCH_HEAD^{commit}')" == "$merge" ]]
+          printf 'BASE_COMMIT=%s\nHEAD_COMMIT=%s\nMERGE_COMMIT=%s\n' "$base" "$head" "$merge" >> "$GITHUB_ENV"
+      - name: Export the two model blobs as data
+        shell: bash
+        run: |
+          python3 scripts/export_r01_candidate.py "$BASE_COMMIT" "$HEAD_COMMIT" "$MERGE_COMMIT" \
+            "$RUNNER_TEMP/r01-candidate" "$RUNNER_TEMP/r01-evidence/candidate.json"
+      - name: Install the pinned FreeCAD runtime
+        shell: bash
+        run: bash scripts/install_ci_runtime.sh > "$RUNNER_TEMP/r01-evidence/runtime-install.log" 2>&1
+      - name: Verify R01 offline with the reviewed contract
+        shell: bash
+        run: |
+          evidence="$RUNNER_TEMP/r01-evidence"
+          bash scripts/verify_r01_offline.sh "$RUNNER_TEMP/r01-candidate" "$evidence/r01.json" \
+            > "$evidence/r01.log" 2>&1
+          python3 - "$evidence" <<'PY'
+          import hashlib
+          import json
+          from pathlib import Path
+          import sys
+
+          evidence = Path(sys.argv[1])
+          candidate = json.loads((evidence / "candidate.json").read_text())
+          result = json.loads((evidence / "r01.json").read_text())
+          model_hashes = {entry["path"]: entry["sha256"] for entry in candidate["files"]}
+          contract_hash = hashlib.sha256(Path("baselines/R01/contract.json").read_bytes()).hexdigest()
+          if (result["status"] != "PASS" or result["model_sha256"] != model_hashes
+                  or result["contract_sha256"] != contract_hash):
+              raise SystemExit("R01 report does not match the exported models and reviewed contract")
+          PY
+      - name: Confirm the pull request still points at the tested merge
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ inputs.pull_request }}
+        run: |
+          identity=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER" --jq \
+            'select(.state == "open" and .base.ref == "main") | [.base.sha, .head.sha, .merge_commit_sha] | @tsv')
+          read -r base head merge <<< "$identity"
+          [[ "$base" == "$BASE_COMMIT" && "$head" == "$HEAD_COMMIT" && "$merge" == "$MERGE_COMMIT" ]]
+          printf '%s\n' "$merge" > "$RUNNER_TEMP/r01-evidence/confirmed-merge.txt"
+      - name: Retain the candidate identity and verification reports
+        if: ${{ always() }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: trusted-r01-review-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/r01-evidence/
+          if-no-files-found: warn
+          retention-days: 30

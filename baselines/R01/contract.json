@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "revision": "R01",
+  "provenance": {
+    "p03_assembly_path": "sources/P03/97302_N20_Bogie_A_P03.FCStd",
+    "p03_assembly_sha256": "e0d380c06cb1e33e89758847862be2195d259aaf24f9465c4288930d692bbbae",
+    "reference_paths": [
+      "docs/P03_TRACEABILITY.md",
+      "development/bogie/README.md",
+      "development/wheelset/README.md"
+    ],
+    "wheel_profile": "NMRA RP-25 Code 110, July 2009, selected nominal dimensions",
+    "wheel_profile_url": "https://intermountain-railway.com/ho/RP-25-2009.07.pdf",
+    "measurement_note": "Bogie membership follows the R01 module boundaries. Axle and bearing locations are nominal installed coordinates measured in the hashed P03 source. Drive interfaces follow the P03 traceability record. Local wheelset dimensions follow the documented 14.50 mm design study. The clearance floor is a digital regression threshold for the sampled poses."
+  },
+  "tolerances": {
+    "linear_mm": 0.00001,
+    "axis_direction": 0.000001
+  },
+  "bogie": {
+    "file": "development/bogie/Bogie_Assembly_R01.FCStd",
+    "roots": {
+      "BogieSubframe": {
+        "visible": true,
+        "members": ["OpenCarrier", "AxleKeeper"]
+      },
+      "BogieBolster": {
+        "visible": true,
+        "members": ["YokeSeatA", "R02ADatumCrownLeft", "R02ADatumCrownRight", "R02APivotSleeve", "DriveAPivotScrew", "DriveAPivotNut"]
+      },
+      "CompleteWheelsets": {
+        "visible": true,
+        "members": ["InboardWheelset", "CentreWheelset", "OuterWheelset"]
+      },
+      "DriveUnit": {
+        "visible": true,
+        "members": ["UprightMount", "ExactMotor", "MotorBevel", "AxleBevel"]
+      },
+      "PickupRouting": {
+        "visible": false,
+        "members": ["PickupRelocated", "PickupFlex", "PickupDCCLead"]
+      },
+      "BodyContext": {
+        "visible": false,
+        "members": ["R03BodyShellGearRelief", "R07RetainedRoofComplete", "R13RetainedCabA", "R13BonnetA", "R02APivotBridge", "R02ADatumLandLeft", "R02ADatumLandRight", "LocalTankPlate", "LocalCabPlateA"]
+      }
+    },
+    "wheelsets": {
+      "InboardWheelset": {
+        "members": ["DriveAWheel0__1", "DriveAWheel0_1", "DrivenDAxle", "DriveABearing1L", "DriveABearing1R", "DriveAAxleShim0L", "DriveAAxleShim0R"],
+        "wheels": ["DriveAWheel0__1", "DriveAWheel0_1"],
+        "axle": "DrivenDAxle",
+        "axis_centre_mm": [47.3333333333333, 0, 7.16666666666667],
+        "bearings": {
+          "DriveABearing1L": [47.3333333333333, -5.15, 7.16666666666667],
+          "DriveABearing1R": [47.3333333333333, 5.15, 7.16666666666667]
+        }
+      },
+      "CentreWheelset": {
+        "members": ["DriveAWheel1__1", "DriveAWheel1_1", "DriveAAxle1", "DriveABearing2L", "DriveABearing2R", "DriveAAxleShim1L", "DriveAAxleShim1R", "R02DriveACentreSliderL", "R02DriveACentreSliderR"],
+        "wheels": ["DriveAWheel1__1", "DriveAWheel1_1"],
+        "axle": "DriveAAxle1",
+        "axis_centre_mm": [74.3333333333335, 0, 7.16666666666667],
+        "bearings": {
+          "DriveABearing2L": [74.3333333333335, -4.2, 7.16666666666667],
+          "DriveABearing2R": [74.3333333333335, 4.2, 7.16666666666667]
+        }
+      },
+      "OuterWheelset": {
+        "members": ["DriveAWheel2__1", "DriveAWheel2_1", "DriveAAxle2", "DriveABearing3L", "DriveABearing3R", "DriveAAxleShim2L", "DriveAAxleShim2R"],
+        "wheels": ["DriveAWheel2__1", "DriveAWheel2_1"],
+        "axle": "DriveAAxle2",
+        "axis_centre_mm": [101.3333333333335, 0, 7.16666666666667],
+        "bearings": {
+          "DriveABearing3L": [101.3333333333335, -5.15, 7.16666666666667],
+          "DriveABearing3R": [101.3333333333335, 5.15, 7.16666666666667]
+        }
+      }
+    },
+    "bearing": {"bore_mm": 2, "outer_mm": 5, "width_mm": 2},
+    "axle": {"diameter_mm": 2, "length_mm": 22.4, "direction": [0, 1, 0]},
+    "wheel_witness": {
+      "back_to_back_mm": 14.5,
+      "hub_face_span_mm": 13.5,
+      "tread_diameter_mm": 14.3333333333333,
+      "back_face_probe_radius_mm": 3,
+      "hub_face_probe_radius_mm": 1.5
+    },
+    "drive": {
+      "mount": "UprightMount",
+      "motor": "ExactMotor",
+      "pinion": "MotorBevel",
+      "axle_gear": "AxleBevel",
+      "adjacent_bearing": "DriveABearing1R",
+      "driven_axle": "DrivenDAxle",
+      "shaft_axis_point_mm": [47.3333333333333, 0, 20.6666666666667],
+      "flange_z_mm": 20.6666666666667,
+      "shaft_diameter_mm": 3,
+      "pinion_hub_depth_mm": 5.65,
+      "gear_back_y_mm": 3.85,
+      "gear_to_bearing_mm": 0.3,
+      "max_total_float_mm": 0.06,
+      "d_flat_start_y_mm": 1.5,
+      "d_flat_end_y_mm": 4,
+      "d_flat_offset_mm": 0.75
+    }
+  },
+  "wheelset": {
+    "file": "development/wheelset/Wheelset_R01_Concept.FCStd",
+    "roots": {
+      "Wheelset": {"visible": true, "members": ["BrassAxle", "RightWheel", "LeftWheel"]},
+      "Sections": {"visible": true, "members": ["TyreSection", "CentreSection"]}
+    },
+    "wheels": {
+      "LeftWheel": {"members": ["LeftTyre", "LeftCentre"], "tyre": "LeftTyre", "centre": "LeftCentre"},
+      "RightWheel": {"members": ["RightTyre", "RightCentre"], "tyre": "RightTyre", "centre": "RightCentre"}
+    },
+    "axle": "BrassAxle",
+    "diameter_mm": 2,
+    "length_mm": 22.4,
+    "back_to_back_mm": 14.5,
+    "hub_face_span_mm": 13.5,
+    "tread_diameter_mm": 14.3333333333333,
+    "tyre_width_mm": 2.794,
+    "gauge_flange_width_mm": 0.762,
+    "check_gauge_mm": 15.262,
+    "gauging_height_mm": 0.254,
+    "flange_depth_mm": 0.635,
+    "seat_diameter_mm": 12
+  },
+  "clearance": {
+    "wheelset": "OuterWheelset",
+    "rotating_obstacles": ["OpenCarrier", "AxleKeeper", "YokeSeatA", "UprightMount", "ExactMotor", "MotorBevel", "AxleBevel"],
+    "fixed_obstacles": ["R03BodyShellGearRelief", "R07RetainedRoofComplete", "R13RetainedCabA", "R13BonnetA", "R02APivotBridge", "R02ADatumLandLeft", "R02ADatumLandRight", "LocalTankPlate", "LocalCabPlateA", "PickupRelocated", "PickupFlex", "PickupDCCLead"],
+    "pivot_mm": [74.3333333333335, 0, 0],
+    "sideplay_mm": [-0.15, 0, 0.15],
+    "yaw_deg": [-7.475, 0, 7.475],
+    "minimum_mm": 0.60
+  }
+}

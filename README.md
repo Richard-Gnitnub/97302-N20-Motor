@@ -9,6 +9,7 @@ P03 is the candidate baseline for the OO Bogie A upright N20 drive. Owner approv
 | Installed views | [Side elevation and driven-axle section](sources/P03/P03_Installed_Layout.png) |
 | Print exports | [Carrier plate](sources/P03/Bambu_Studio/97302_N20_P03_Carrier_X1C_PLA.3mf), [bevel gear plate](sources/P03/Bambu_Studio/97302_N20_P03_Bevel_Gears_X1C_02_PLA.3mf), [STLs](sources/P03/STL/) |
 | Fit-trial instructions | [P03 print and first-run notes](sources/P03/START_HERE.md) |
+| Physical trial records | [P03 chassis and R01 wheelset trial sheets](docs/TRIAL_RECORDS.md) |
 | Baseline identity | [Archive and file manifest](sources/P03-manifest.json) |
 | Engineering evidence | [Interface traceability and physical trial status](docs/P03_TRACEABILITY.md) |
 | Chassis design research | [PenBits sprung diesel bogies](docs/BOGIE_CHASSIS_RESEARCH.md) |
@@ -37,8 +38,8 @@ From the project root on a clean checkout, use a new report directory for each r
 
 Add `--archive /path/to/97302_N20_Bogie_A_P03_Installed_Prototype.zip` to compare the original ZIP and its members with the manifest.
 
-The checks verify source integrity, reopen the native assembly, measure selected CAD interfaces and read the actual print inventory. The omission test removes a required printable item from a temporary copy of a plate while retaining its metadata. The physical trial status is recorded in the traceability notes.
+The checks verify P03 source integrity, native CAD and print inventory. The R01 check measures the saved assemblies against the [R01 contract](baselines/R01/contract.json) and verifies failure for a missing module and a displaced wheelset. The physical trial status is recorded in the traceability notes.
 
 The `n20-bogie-regression` job runs on pull requests to `main` and pushes to `main`. The run page retains reports keyed to the tested commit. [GitHub Actions runs](https://github.com/Richard-Gnitnub/97302-N20-Motor/actions/workflows/regression.yml)
 
-See [Regression and evidence](docs/REGRESSION.md) for current coverage, how R01 will enter the automated checks, and what needs independent review.
+See [Regression and evidence](docs/REGRESSION.md) for current coverage, the trusted review workflow, and what needs independent review.
