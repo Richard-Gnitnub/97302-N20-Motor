@@ -13,10 +13,17 @@ P03 is the candidate baseline for the OO Bogie A upright N20 drive. Owner approv
 | Engineering evidence | [Interface traceability and physical trial status](docs/P03_TRACEABILITY.md) |
 | Chassis design research | [PenBits sprung diesel bogies](docs/BOGIE_CHASSIS_RESEARCH.md) |
 
-## Development
+## Bogie subassemblies
 
-- [Modular bogie assembly](development/bogie/README.md) with separate subframe, bolster, complete wheelsets, drive unit and pickups.
-- [Insulated wheelset R01](development/wheelset/README.md) with a steel tyre, printed centre and brass axle.
+[Open the complete R01 assembly in FreeCAD](development/bogie/Bogie_Assembly_R01.FCStd) or see the [module interfaces](development/bogie/README.md). Select a thumbnail to open the larger CAD view. Digital status refers to the R01 assembly derived from P03.
+
+| Preview | Subassembly | Revision | Digital status | Physical status |
+| --- | --- | --- | --- | --- |
+| [![CAD view of the ladder subframe and keeper](development/bogie/thumbnails/subframe.png)](development/bogie/views/subframe.png) | Bogie subframe | R01 | Native readback passed | `NOT RUN` print and keeper fit trial |
+| [![CAD view of the bogie bolster and pivot hardware](development/bogie/thumbnails/bolster.png)](development/bogie/views/bolster.png) | Bogie bolster | R01 | Native readback passed | `BLOCKED` loaded fit awaits body attachments |
+| [![CAD view of the driven, sprung and free wheelsets](development/bogie/thumbnails/wheelsets.png)](development/bogie/views/wheelsets.png) | Complete wheelsets | R01 | Three P03 wheelsets reopened. The [insulated wheelset](development/wheelset/README.md) is a separate study. | `NOT RUN` wheelset fit, retention and running trials |
+| [![CAD view of the upright N20 drive and bevel gears](development/bogie/thumbnails/drive.png)](development/bogie/views/drive.png) | Drive unit | R01 | Motor, mount and bevels reopened | `NOT RUN` assembled drive trial |
+| [![CAD view of pickup routing in the installed bogie](development/bogie/thumbnails/pickups.png)](development/bogie/views/pickups.png) | Pickups | R01 | Connector and route witnesses reopened | `BLOCKED` wheel wipers and service wiring open |
 
 ## Run the regression
 
@@ -33,3 +40,5 @@ Add `--archive /path/to/97302_N20_Bogie_A_P03_Installed_Prototype.zip` to compar
 The checks verify source integrity, reopen the native assembly, measure selected CAD interfaces and read the actual print inventory. The omission test removes a required printable item from a temporary copy of a plate while retaining its metadata. The physical trial status is recorded in the traceability notes.
 
 The `n20-bogie-regression` job runs on pull requests to `main` and pushes to `main`. The run page retains reports keyed to the tested commit. [GitHub Actions runs](https://github.com/Richard-Gnitnub/97302-N20-Motor/actions/workflows/regression.yml)
+
+See [Regression and evidence](docs/REGRESSION.md) for current coverage, how R01 will enter the automated checks, and what needs independent review.

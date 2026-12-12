@@ -21,3 +21,9 @@ bash scripts/freecad_runtime.sh development/bogie/build_bogie.py --verify
 mkdir -p reports
 bash scripts/freecad_runtime.sh development/bogie/build_bogie.py reports/Bogie_Assembly_R01_rebuilt.FCStd
 ```
+
+Refresh the README thumbnails and linked views from the shipped assembly with the same runtime. Each PNG records its source model SHA-256 and module ID.
+
+```bash
+bash scripts/freecad_runtime.sh development/bogie/render_thumbnails.py
+```
