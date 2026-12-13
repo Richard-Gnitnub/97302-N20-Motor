@@ -21,6 +21,8 @@ At 14.50 mm back-to-back the candidate extends 0.494 mm farther outboard per sid
 
 ## Wheel construction
 
+See the [Carvera Pro wheel manufacture study](CARVERA_WHEEL_MANUFACTURE.md) for a proposed fourth-axis fixture and steel tyre qualification trial.
+
 Turn the tyre bore and running surface concentric. The concept uses a Ø12 mm bore and an axial shoulder to locate the printed centre. Press the centre in from the back, leaving exposed steel for a wiper. The model uses nominal contact at both press fits. Establish the two interferences independently with coupons in the actual material and print orientation, using a measured tyre bore and actual axle stock. Record insertion force, retention after dwell and any cracking or distortion.
 
 Start with press-on centres on plain brass journals and a back-to-back fixture. A screw-retained variant can use the same tyre and centre envelope if a plain register centres the wheel, a torque feature carries drive and the isolated fastener supplies axial retention. Keep the bearing journals round. Qualify a driven brass axle separately against the P03 steel axle, D-flat, gear retention, mesh and axial float.
