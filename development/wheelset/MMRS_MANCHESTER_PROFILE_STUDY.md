@@ -40,7 +40,7 @@ For the Class 37 steel ring, the proposed sequence is:
 4. Finish to width using a shouldered arbor or turned-in-place split ring that locates the tyre without distorting it. Check the released ring for seat size, contour, bore-to-tread runout and back-face runout. Inspect a first steel ring before repeating the machining settings for its mate.
 5. Press in the plain printed disc after machining. Check retention, runout and electrical isolation again after the disc goes onto the Ø2 mm brass axle. Gauge the paired wheels against the selected turnout before making more.
 
-The same sequence informs a later Carvera trial. The finished contour and datums transfer across processes. Cutter paths and fixtures need their own verification. [Carvera companion study](CARVERA_WHEEL_MANUFACTURE.md)
+The same sequence informs a later Carvera trial. The [0.005 mm Makera rotary study](MAKERA_R02_ROTARY_STUDY.md) compares an externally compensated fourth-axis path with Studio's original path against this R02 section. The finished contour and datums transfer across processes. Cutter paths and fixtures need their own verification. [R01 Carvera fixture study](CARVERA_WHEEL_MANUFACTURE.md)
 
 ## Evidence before release
 
@@ -48,6 +48,7 @@ The same sequence informs a later Carvera trial. The finished contour and datums
 | --- | --- |
 | Native model reopens, both steel tyres match the section, published callouts agree within CAD readback tolerance | `PASS` |
 | Diameter edit updates both tyres and preserves the profile and the bore, then restores nominal geometry | `PASS` |
+| Makera Studio fourth-axis stock preview and independent sweep of the compensated outer profile | [Simulation completed](MAKERA_R02_ROTARY_STUDY.md) |
 | Crest and datum confirmed against an independent Manchester master | `BLOCKED` pending master |
 | Lathe or Carvera cut, press fits, runout, electrical isolation and passage through selected 16.5 mm turnout | `NOT RUN` |
 

@@ -1,0 +1,60 @@
+{
+  "source_model": "Wheelset_R02_Manchester_Study.FCStd",
+  "source_model_sha256": "d7b9faf0c866d198148645471665d30afa8f2b439c12534494f47c6660472136",
+  "makera_studio_version": "0.1.4.0",
+  "blank_diameter_mm": 18,
+  "blank_length_mm": 4,
+  "ball_nose_diameter_mm": 0.4,
+  "flange_back_x_mm": 0.984,
+  "studio_generated_baseline": {
+    "project_sha256": "3a439c720962fb904dad5832dbdee02e0440254ade47585cafe5f1736154cc37",
+    "ring_count": 41,
+    "configured_stepover_mm": 0.005,
+    "measured_axial_pitch_mm": 0.04999995231628418,
+    "min_flange_radius_error_mm": -0.04053471862403146
+  },
+  "independent_sweep": {
+    "radial_error_convention": "remaining stock radius minus nominal R02 radius",
+    "axial_measurement_interval_mm": 5e-05,
+    "device_inputs": [
+      {
+        "input_sha256": "fbe5a5aff28094fde7e12435aaf9827ab52a9b119c264b6f4b99c54a51f318a2",
+        "ring_count": 407,
+        "axial_extent_mm": [
+          0.985,
+          3.015
+        ],
+        "axial_pitch_mm": 0.005,
+        "rotary_degrees_per_ring": 360,
+        "min_outer_section_radius_error_mm": 1.0001022546113347e-05,
+        "max_working_flange_radius_error_mm": 0.000468244993840905,
+        "max_flange_root_radius_error_mm": 0.0007075369796023523,
+        "max_flange_and_crest_radius_error_mm": 0.10176283334558267
+      },
+      {
+        "input_sha256": "aa4506c38604ef065beff34e909d47439b39ce711b7245e9ebc5fc3141cf96eb",
+        "ring_count": 487,
+        "axial_extent_mm": [
+          0.785,
+          3.215
+        ],
+        "axial_pitch_mm": 0.005,
+        "rotary_degrees_per_ring": 360,
+        "min_outer_section_radius_error_mm": 1.0001022546113347e-05,
+        "max_working_flange_radius_error_mm": 0.000468244993840905,
+        "max_flange_root_radius_error_mm": 0.0007075369796023523,
+        "max_flange_and_crest_radius_error_mm": 0.005589348974519126
+      }
+    ]
+  },
+  "studio_stock_preview": {
+    "scope": "qualitative stock playback using the 487-ring external path in a preview-only project",
+    "preview_project_sha256": "775c5ee5d5dcff9c4823f34da52d3355891dc4930590f8a9dde8ed099aa92704",
+    "ring_count": 487,
+    "removed_stock_in_compensated_preview": true,
+    "unchanged_stock_in_air_cut_control": true
+  },
+  "comparison_image": "../views/r02-makera-flange-comparison.png",
+  "comparison_image_sha256": "45e2c55ebd3f01425fc549b293f9ef62af5272d3847555e2daa8d581a1ea2834",
+  "physical_trials": "NOT RUN"
+}
