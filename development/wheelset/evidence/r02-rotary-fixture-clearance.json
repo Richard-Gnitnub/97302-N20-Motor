@@ -1,0 +1,32 @@
+{
+  "r02_source_sha256": "d7b9faf0c866d198148645471665d30afa8f2b439c12534494f47c6660472136",
+  "fixture_fcstd_sha256": "3ee56aeb5f34cd99d03747fb96b2524e5f2a3eed09afe3225b2146e777696426",
+  "fixture_mesh_sha256": "d7165239664d808ca1fd2d729ce06a45bce79a2715e878902120c926346da27c",
+  "saved_makera_path_record_sha256": "9217927a35b2a5e51dfb2e23a4a34a2b6b2190f1891eb73c4ca39f871386e1d4",
+  "verification": {
+    "fixture_fit_reopen": "PASS",
+    "rotated_r02_reference_exact": true,
+    "register_parameter_edit_and_restore": "PASS",
+    "studio_version": "0.1.4.0",
+    "studio_fixture_playback_completed": true,
+    "studio_raised_fixture_control_completed": true,
+    "studio_alert_for_raised_display_fixture_observed": false,
+    "raised_fixture_offset_z_mm": 14.0,
+    "raised_control_cap_to_holder_nose_intersection_mm3": 22.525608482938495
+  },
+  "clearance_mm": {
+    "ball_to_cap_with_eccentricity": 0.296392,
+    "shank_to_fixture": 2.296392,
+    "holder_nose_to_fixture": 12.296392,
+    "holder_body_to_conditional_chuck_proxy": 3.501,
+    "shoulder_to_semi_finish_stock_upper_bound": 0.235925333
+  },
+  "setup_assumptions": {
+    "holder_nose_distance_from_tip_mm": 12.0,
+    "cap_radial_offset_allowance_mm": 0.015,
+    "maximum_chuck_face_x_from_flange_back_mm": -12.0,
+    "tailstock_fitted": false
+  },
+  "actual_machine_clearance": "NOT RUN",
+  "finish_motion_input_sha256": "aa4506c38604ef065beff34e909d47439b39ce711b7245e9ebc5fc3141cf96eb"
+}

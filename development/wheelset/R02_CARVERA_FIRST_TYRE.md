@@ -13,6 +13,8 @@ The [saved R02 model](Wheelset_R02_Manchester_Study.FCStd) and [drawing 97302-W0
 
 ![R02 tyre on the shouldered mandrel, showing the bore register, face clamp and cutter approach](views/r02-carvera-mandrel.png)
 
+See the [editable FreeCAD fixture and 0.005 mm clearance study](R02_CARVERA_FIXTURE_CLEARANCE.md) for the modeled register, cap and holder envelope.
+
 Transfer B from the shoulder before installing the tyre. Set Y and radial Z from the calibrated A-axis centre. Clock the bare register and shoulder before mounting the blank. Then indicate the mounted preform and check again after any change in tailstock preload. Use a known-diameter witness to verify the rotational Z offset. [Makera rotational Z-offset check](https://wiki.makera.com/en/carvera/troubleshooting/4th-axis/Rotational_z_offset)
 
 The 487-ring finish extends from X = −0.199 to +2.231 mm relative to B. Its lowest programmed tip radius is **6.811 mm**. An ideal concentric Ø13 mm land has about **0.311 mm of radial separation** from that lowest tip. This checks the local clamp layout only. Use the actual tool, shank, holder, jaw, cap, screw, nose and tailstock dimensions to verify clearance over all A angles, tool changes, approaches and retracts before cutting. Check the roughing tool separately. Prove the travel with the spindle stopped and the path offset clear of the work and fixture. The previous [Ø18 × 4 mm simulation blank](MAKERA_R02_ROTARY_STUDY.md) supplies comparison stock geometry. An oversize Ø18 mm disc is a candidate for the flat fixture. Allow stock for both facing cuts and size the disc, holding land and mandrel shank to the actual grip and cutter loads.
