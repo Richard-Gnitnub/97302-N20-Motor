@@ -8,6 +8,7 @@ from pathlib import Path
 
 import FreeCAD as App
 import Part
+import Sketcher
 
 from build_wheelset import (
     AXIS, AXLE_DIAMETER, AXLE_LENGTH, FACE_RECESS, HUB_DIAMETER, HUB_FACE_SPAN,
@@ -35,24 +36,21 @@ SHOULDER = WIDTH - 0.45
 CANDIDATE = Path(__file__).with_name("Wheelset_R02_Manchester_Study.FCStd")
 
 
-def profile_point(axial, height):
-    return vector((axial, TREAD_RADIUS + height))
-
-
-def segment(start, end):
-    return Part.makeLine(profile_point(*start), profile_point(*end))
-
-
-def profile_arc(center, radius, start_angle, end_angle):
-    points = [
-        profile_point(center[0] + radius * math.cos(angle), center[1] + radius * math.sin(angle))
-        for angle in (start_angle, (start_angle + end_angle) / 2, end_angle)
-    ]
-    return Part.Arc(*points).toShape()
-
-
-def tyre_section():
+def tyre_section(tread_radius=TREAD_RADIUS):
     """Axial origin is the flange back. Radial zero is the tread extension at .018 in."""
+    def profile_point(axial, height):
+        return vector((axial, tread_radius + height))
+
+    def segment(start, end):
+        return Part.makeLine(profile_point(*start), profile_point(*end))
+
+    def profile_arc(center, radius, start_angle, end_angle):
+        points = [
+            profile_point(center[0] + radius * math.cos(angle), center[1] + radius * math.sin(angle))
+            for angle in (start_angle, (start_angle + end_angle) / 2, end_angle)
+        ]
+        return Part.Arc(*points).toShape()
+
     def tread_height(axial):
         return -TREAD_SLOPE * (axial - FLANGE_STATION)
 
@@ -105,14 +103,77 @@ def centre_section():
     return Part.makePolygon([vector(point) for point in points])
 
 
+def add_tyre_revolution(document, design):
+    dimensions = document.addObject("App::VarSet", "WheelDimensions")
+    dimensions.Label = "Wheel dimensions"
+    dimensions.addProperty(
+        "App::PropertyLength", "TreadDiameter", "Wheel",
+        "Diameter at the Figure 3A tread datum. The bore and Manchester profile stay fixed.",
+    )
+    dimensions.TreadDiameter = 2 * TREAD_RADIUS
+    design.addObject(dimensions)
+
+    section = document.addObject("Sketcher::SketchObject", "TyreSection")
+    section.Label = "Manchester section · study crown"
+    # Sketch X follows the axle; sketch Y points radially outwards.
+    axis_rotation = App.Rotation(AXIS, App.Vector(0, 0, 1), App.Vector(1, 0, 0), "XYZ")
+    section.Placement = App.Placement(App.Vector(0, 0, TREAD_RADIUS), axis_rotation)
+    diameter = "WheelDimensions.TreadDiameter"
+    section.setExpression("Placement.Base.z", f"{diameter} / 2")
+    design.addObject(section)
+
+    def local(point):
+        return App.Vector(point.y, point.z - TREAD_RADIUS, 0)
+
+    for edge in tyre_section().OrderedEdges:
+        start, end = edge.FirstParameter, edge.LastParameter
+        first, last = local(edge.valueAt(start)), local(edge.valueAt(end))
+        if isinstance(edge.Curve, Part.Circle):
+            geometry = Part.Arc(first, local(edge.valueAt((start + end) / 2)), last)
+        else:
+            geometry = Part.LineSegment(first, last)
+        section.addGeometry(geometry, False)
+
+    # The first seven edges are the running contour. The back, seat,
+    # shoulder, pilot and front close the sketch around the insulating disc.
+    back, seat, shoulder, pilot, front = range(7, 12)
+    for edge_index in range(back):
+        section.addConstraint(Sketcher.Constraint("Block", edge_index))
+    for first, second in zip((back - 1, back, seat, shoulder, pilot, front),
+                             (back, seat, shoulder, pilot, front, 0)):
+        section.addConstraint(Sketcher.Constraint("Coincident", first, 2, second, 1))
+    for edge_index in (back, shoulder, front):
+        section.addConstraint(Sketcher.Constraint("Vertical", edge_index))
+    for edge_index in (seat, pilot):
+        section.addConstraint(Sketcher.Constraint("Horizontal", edge_index))
+    section.addConstraint(Sketcher.Constraint("DistanceX", shoulder, 1, SHOULDER))
+    for edge_index, radius in ((seat, SEAT), (pilot, PILOT)):
+        index = section.addConstraint(Sketcher.Constraint("DistanceY", edge_index, 1, radius - TREAD_RADIUS))
+        section.setExpression(f"Constraints[{index}]", f"{radius} mm - {diameter} / 2")
+
+    tyre = document.addObject("Part::Revolution", "TyreRevolution")
+    tyre.Label = "Steel tyre · 360° revolution"
+    tyre.Source = section
+    tyre.Axis = AXIS
+    tyre.Base = App.Vector()
+    tyre.Angle = 360
+    tyre.Solid = True
+    design.addObject(tyre)
+    section.Visibility = False
+    tyre.Visibility = False
+    return tyre
+
+
 def build(output):
-    outline = tyre_section()
     centre = centre_section()
-    tyre_solid, centre_solid = revolve(outline), revolve(centre)
+    centre_solid = revolve(centre)
     axle = Part.makeCylinder(AXLE_DIAMETER / 2, AXLE_LENGTH, -AXIS * (AXLE_LENGTH / 2), AXIS)
     document = App.newDocument("Wheelset_R02_Manchester_Study")
     try:
         document.Label = "Class 37 free wheelset R02 · MMRS Figure 3A study"
+        design = document.addObject("App::DocumentObjectGroup", "TyreDesign")
+        design.Label = "Manchester tyre design"
+        master = add_tyre_revolution(document, design)
         wheelset = document.addObject("App::Part", "Wheelset")
         wheelset.Label = "Manchester contour study · manufacture pending"
         for name, value in (
@@ -128,15 +189,15 @@ def build(output):
         for side, sign in (("Right", 1), ("Left", -1)):
             wheel = document.addObject("App::Part", f"{side}Wheel")
             wheelset.addObject(wheel)
-            add_feature(document, wheel, f"{side}Tyre", "Steel tyre · Fig 3A study", tyre_solid)
+            tyre = document.addObject("App::Link", f"{side}Tyre")
+            tyre.setLink(master)
+            tyre.Label = "Steel tyre · Fig 3A study"
+            wheel.addObject(tyre)
             add_feature(document, wheel, f"{side}Centre", "Printed insulating disc", centre_solid)
             rotation = App.Rotation(App.Vector(0, 0, 1), 0 if sign == 1 else 180)
             wheel.Placement = App.Placement(AXIS * (sign * BACK_TO_BACK / 2), rotation)
 
-        sections = document.addObject("App::DocumentObjectGroup", "Sections")
-        sections.Label = "Axial sections · origin at tyre back"
-        add_feature(document, sections, "TyreSection", "Manchester section · study crown", outline).Visibility = False
-        add_feature(document, sections, "CentreSection", "Plain insulating disc section", centre).Visibility = False
+        add_feature(document, design, "CentreSection", "Plain insulating disc section", centre).Visibility = False
         document.recompute()
         document.saveAs(str(output))
     finally:
@@ -160,6 +221,7 @@ def section_dimensions(section):
     tread_datum = tread_end.z - slope * (root_tangent - tread_end.y)
     face_start, face_end = (vertex.Point for vertex in face.Vertexes)
     return {
+        "tread_diameter_mm": 2 * tread_datum,
         "width_mm": section.BoundBox.YLength,
         "outside_chamfer_mm": axial_rise,
         "outside_chamfer_degrees": math.degrees(math.atan2(radial_rise, axial_rise)),
@@ -173,51 +235,81 @@ def section_dimensions(section):
     }
 
 
+def verify_geometry(document):
+    sketch, master = document.TyreSection, document.TyreRevolution
+    if not sketch.FullyConstrained or master.Source != sketch:
+        raise ValueError("Expected a fully constrained sketch driving the tyre revolution")
+    section = sketch.Shape
+    measured = section_dimensions(section)
+    diameter = document.WheelDimensions.TreadDiameter.Value
+    # Independent reading of the published imperial callouts, expressed in mm and degrees.
+    expected = {
+        "tread_diameter_mm": diameter,
+        "width_mm": 2.032,
+        "outside_chamfer_mm": 0.1016,
+        "outside_chamfer_degrees": 45,
+        "tread_radial_per_axial": 0.05,
+        "root_radius_mm": 0.254,
+        "root_face_station_mm": 0.4572,
+        "flange_face_from_radial_degrees": 20,
+        "crest_above_tread_datum_mm": 0.5588,
+    }
+    for name, value in expected.items():
+        if not math.isclose(measured[name], value, abs_tol=1e-6, rel_tol=0):
+            raise ValueError(f"{name}: measured {measured[name]:.9f}, expected {value}")
+
+    witness = revolve(section)
+    draft_profile = revolve(tyre_section(diameter / 2))
+    if draft_profile.cut(witness).Volume + witness.cut(draft_profile).Volume > 1e-6:
+        raise ValueError("Saved section differs from the documented Figure 3A reconstruction")
+    solids = [document.BrassAxle.Shape.copy()]
+    for side in ("Right", "Left"):
+        tyre = document.getObject(f"{side}Tyre")
+        centre = document.getObject(f"{side}Centre")
+        if tyre.LinkedObject != master:
+            raise ValueError(f"{side} tyre does not link to the native revolution")
+        shape = tyre.Shape
+        if shape.cut(witness).Volume + witness.cut(shape).Volume > 1e-6:
+            raise ValueError(f"{side} tyre differs from the verified section")
+        wheel_placement = document.getObject(f"{side}Wheel").getGlobalPlacement()
+        for feature in (tyre, centre):
+            solid = feature.Shape.copy()
+            solid.Placement = wheel_placement.multiply(solid.Placement)
+            solids.append(solid)
+    if any(not solid.isValid() or len(solid.Solids) != 1 for solid in solids):
+        raise ValueError("Expected two valid tyres, two valid discs and a valid axle")
+    for index, solid in enumerate(solids):
+        for other in solids[:index]:
+            if solid.common(other).Volume > 1e-6:
+                raise ValueError("Nominal wheelset solids interfere")
+    return measured
+
+
 def verify(path):
     document = App.openDocument(str(path))
     try:
         if document.Wheelset.ProfileSource != SOURCE or document.Wheelset.ProfileDrawingSHA256 != FIGURE_SHA256:
             raise ValueError("Saved wheelset points to a different profile authority")
-        section = document.TyreSection.Shape
-        measured = section_dimensions(section)
-        # Independent reading of the published imperial callouts, expressed in mm and degrees.
-        expected = {
-            "width_mm": 2.032,
-            "outside_chamfer_mm": 0.1016,
-            "outside_chamfer_degrees": 45,
-            "tread_radial_per_axial": 0.05,
-            "root_radius_mm": 0.254,
-            "root_face_station_mm": 0.4572,
-            "flange_face_from_radial_degrees": 20,
-            "crest_above_tread_datum_mm": 0.5588,
-        }
-        for name, value in expected.items():
-            if not math.isclose(measured[name], value, abs_tol=1e-6, rel_tol=0):
-                raise ValueError(f"{name}: measured {measured[name]:.9f}, expected {value}")
-        parts = [document.getObject(name) for name in (
-            "RightTyre", "LeftTyre", "RightCentre", "LeftCentre", "BrassAxle",
-        )]
-        solids = [part.Shape.copy() for part in parts]
-        if any(not solid.isValid() or len(solid.Solids) != 1 for solid in solids):
-            raise ValueError("Expected two valid tyres, two valid discs and a valid axle")
-        witness = revolve(section)
-        draft_profile = revolve(tyre_section())
-        if draft_profile.cut(witness).Volume + witness.cut(draft_profile).Volume > 1e-6:
-            raise ValueError("Saved section differs from the documented Figure 3A reconstruction")
-        for part, tyre in zip(parts[:2], solids[:2]):
-            if tyre.cut(witness).Volume + witness.cut(tyre).Volume > 1e-6:
-                raise ValueError(f"{part.Name} differs from the verified section")
-        for part, solid in zip(parts, solids):
-            solid.Placement = part.getGlobalPlacement()
-        for index, solid in enumerate(solids):
-            for other in solids[:index]:
-                if solid.common(other).Volume > 1e-6:
-                    raise ValueError("Nominal wheelset solids interfere")
+        document.recompute()
+        measured = verify_geometry(document)
+        diameter = document.WheelDimensions.TreadDiameter.Value
+        # Exercise the native sketch and both links through a diameter edit in memory.
+        document.WheelDimensions.TreadDiameter = diameter + 1.0
+        document.recompute()
+        resized = verify_geometry(document)["tread_diameter_mm"]
+        document.WheelDimensions.TreadDiameter = diameter
+        document.recompute()
+        restored = verify_geometry(document)["tread_diameter_mm"]
+        measured.pop("tread_diameter_mm")
         return {
             "status": "PASS",
             "model_sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
             "figure_sha256": FIGURE_SHA256,
             "published_dimensions": measured,
+            "tread_diameter_recompute_mm": {
+                "resized": resized,
+                "restored": restored,
+            },
             "crest_qualification": "BLOCKED",
             "physical_trials": "NOT RUN",
         }

@@ -2,6 +2,10 @@
 
 [Open the R02 wheelset in FreeCAD](Wheelset_R02_Manchester_Study.FCStd). Each wheel has a turned steel tyre and a plain printed insulating disc on a Ø2 mm brass axle. The steam-driver tutorial supplies the running profile and turning method. The Class 37 centre needs a hub and a concentric tyre register. The study omits the steam wheel’s spokes, balance weights and crankpin.
 
+## Change wheel diameter
+
+In FreeCAD, select **Manchester tyre design → Wheel dimensions**. Edit **Tread Diameter** in the **Data** tab and recompute. The model starts at Ø14.333 mm at the Figure 3A tread datum. A fully constrained sketch drives a native 360° revolution about the axle axis. Both tyres link to that solid. The radial move preserves the Manchester contour, the Ø12 mm seat, the shoulder and the Ø11.4 mm pilot. Check wall thickness and bogie clearance for any new diameter.
+
 ## Controlling profile
 
 Use the Manchester Wheel Profile in Figure 3A of *Making your own wheels*. The values below are fixed for this project. Convert inches at exactly 25.4 mm per inch. Check the native section against the published callouts. The drawing link and checksum are in the [references](../../references/README.md). [MMRS article](https://www.mmrs.co.uk/technical-articles/making-wheels/) · [Figure 3A](https://mmrs.co.uk/wp-content/uploads/2015/01/Wheel-Fig3A.pdf)
@@ -41,6 +45,7 @@ The same sequence informs a later Carvera trial. The finished contour and datums
 | Check | Status |
 | --- | --- |
 | Native model reopens, both steel tyres match the section, published callouts agree within CAD readback tolerance | `PASS` |
+| Diameter edit updates both tyres and preserves the profile and the bore, then restores nominal geometry | `PASS` |
 | Crest and datum confirmed against an independent Manchester master | `BLOCKED` pending master |
 | Lathe or Carvera cut, press fits, runout, electrical isolation and passage through selected 16.5 mm turnout | `NOT RUN` |
 

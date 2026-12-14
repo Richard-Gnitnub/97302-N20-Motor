@@ -6,7 +6,7 @@
 
 The same job now checks the two saved R01 models against the versioned contract. The verifier opens them directly and measures module membership, bearing and axle geometry, drive interfaces, tyre gauge and sampled free-outer clearance. It requires the expected failures when a module is missing and when the outer wheelset is displaced. The separate local bogie-builder check still compares its 47 geometry witnesses with the hashed P03 assembly. [R01 contract](../baselines/R01/contract.json) · [R01 witness comparison](../development/bogie/README.md)
 
-The Manchester wheelset step reopens the separate R02 study, measures the Figure 3A callouts and checks that both tyre solids match the same section. Its report records the model and source drawing hashes. Crown master confirmation and physical qualification stay open. Review any change to the source, datum interpretation or expected dimensions against the publisher’s Figure 3A. [Manchester study](../development/wheelset/MMRS_MANCHESTER_PROFILE_STUDY.md) · [Source drawing record](../references/README.md)
+The Manchester wheelset step reopens the separate R02 study, measures the Figure 3A callouts and checks that both tyre solids match the same section. It edits the tread diameter, recomputes both tyres, checks the section including the press-fit bore, and restores the saved diameter in memory. Its report records the model and source drawing hashes. Crown master confirmation and physical qualification stay open. Review any change to the source, datum interpretation or expected dimensions against the publisher’s Figure 3A. [Manchester study](../development/wheelset/MMRS_MANCHESTER_PROFILE_STUDY.md) · [Source drawing record](../references/README.md)
 
 ## Preventing drift between revisions
 
