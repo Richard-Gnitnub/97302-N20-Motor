@@ -48,3 +48,25 @@ Test one free outer wheelset after qualifying both press interfaces. The [R01 de
 | Test electrical isolation between tyres and from each tyre to the brass axle | `NOT RUN` | Record readings and meter range. Repeat retention and isolation after cycling. |
 | Check bearing freedom and wheel contact, then pass the intended curve and turnout in both directions | `NOT RUN` | Record track and load configuration, direction and any contact or derailment. |
 | Verify separate pickup paths when wipers are installed | `BLOCKED` | Record each wiper's continuity and isolation with the harness fitted. |
+
+## R02 first steel tyre trial
+
+Use the [R02 Carvera mandrel and cut plan](../development/wheelset/R02_CARVERA_FIRST_TYRE.md). Copy this sheet for the trial. Report radial and axial runout as the maximum minus the minimum over 360°.
+
+| Record | Actual setup |
+| --- | --- |
+| Date, operator, Git commit, R02 CAD SHA-256 and machining-file SHA-256 | |
+| Carvera and fourth-axis revision, controller version and rotational Z witness result | |
+| Steel grade, batch, preform sizes and soft-metal and steel coupon results | |
+| Mandrel, measured register and seat slip fit, cap and clamping method, tailstock and fixture clearance check | |
+| Finish tool diameter, stickout, tool length, work offset, cutting settings and stock left before finish | |
+| Optical scale check, bore gauges, indicator graduation, inspection arbor ID and bare arbor and shoulder readings | |
+
+| Check in order | Status | Record |
+| --- | --- | --- |
+| Preform and mandrel | `NOT RUN` | Seat and pilot sizes, shoulder depth, overall width, indication before and after clamping, tailstock effects and signs of slip. |
+| Released profile | `NOT RUN` | Flange, root, crest and tread overlays at four clock positions. Record deviations from A and B and defects. |
+| Released radial and axial runout | `NOT RUN` | Tread at X = 1.000 mm from B and back face at about 7.0 mm radius. Record high spots and repeat after remounting. |
+| After pressing | `NOT RUN` | Repeat runout after centre and axle fitting. Record bare axle runout, retention and electrical isolation. |
+| Matched wheelset on the intended 16.5 mm track | `NOT RUN` | Back-to-back, both wheel check gauges, turnout identity, crossing support and passage in both directions. |
+| Independent Manchester crest and datum confirmation | `BLOCKED` | Master, form tool or more complete drawing and measured comparison. |

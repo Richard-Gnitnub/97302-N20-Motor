@@ -18,7 +18,7 @@ Studio’s **Device** view played both imported paths offline and showed the cut
 | Compensated pass, 407 rings | 0.005 mm | Up to 0.00047 mm stock left | Up to 0.00071 mm stock left | Up to 0.10176 mm stock left |
 | Compensated pass with end access, 487 rings | 0.005 mm | Up to 0.00047 mm stock left | Up to 0.00071 mm stock left | Up to 0.00559 mm stock left |
 
-Both compensated sweeps cleared the sampled outer contour. The back edge accounts for the largest residual on the 487-ring pass. Physical steel cutting, workholding, bore and face operations, runout and turnout performance are `NOT RUN`.
+Both compensated sweeps cleared the sampled outer contour. The back edge accounts for the largest residual on the 487-ring pass. Physical steel cutting, workholding, bore and face operations, runout and turnout performance are `NOT RUN`. The [first R02 steel tyre plan](R02_CARVERA_FIRST_TYRE.md) records the proposed fixture, cut order and inspection.
 
 ![Radial section and error plots comparing the native working-flange gouge with the compensated rotary pass](views/r02-makera-flange-comparison.png)
 
