@@ -15,6 +15,7 @@ For modelling, start with the [project profile](.agents/skills/PROJECT_PROFILE.m
 | Baseline identity | [Archive and file manifest](sources/P03-manifest.json) |
 | Engineering evidence | [Interface traceability and physical trial status](docs/P03_TRACEABILITY.md) |
 | Chassis design research | [PenBits sprung diesel bogies](docs/BOGIE_CHASSIS_RESEARCH.md) |
+| Class 37 wheel manufacture | [A4 wheelset drawing](development/wheelset/97302-W01_R02_Manchester_Wheelset.pdf) · [Manchester-profile study](development/wheelset/MMRS_MANCHESTER_PROFILE_STUDY.md) · [MMRS references](references/README.md) |
 
 ## Bogie subassemblies
 

@@ -6,3 +6,4 @@ __pycache__/
 *.FCStd1
 *.FCBak
 reports/
+/references/local/

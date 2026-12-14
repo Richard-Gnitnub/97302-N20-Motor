@@ -1,5 +1,7 @@
 # R01 wheel manufacture study using a Carvera Pro
 
+Use [MMRS Figure 3A](MMRS_MANCHESTER_PROFILE_STUDY.md) for the current Class 37 tyre profile. The R01 notes below record the earlier Code 110 fixture study. Update the workholding and tool reach for R02 after qualifying its contour master.
+
 **Status** `NOT RUN`. This study covers the steel tyres for the R01 free outer wheelset. It assumes the full-size Makera Carvera desktop mill and a compatible fourth-axis module. Confirm the exact machine and rotary revision before designing the fixture. Makera documents simultaneous rotary milling and lists steel as suitable for limited use. The tyre process needs its own material and repeatability evidence. [Carvera specifications](https://www.makera.com/products/carvera) · [Fourth-axis module](https://www.makera.com/products/carvera-4th-axis-module)
 
 ## Source demonstration

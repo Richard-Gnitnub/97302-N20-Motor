@@ -12,7 +12,7 @@
 
 ## Development order
 
-For the next CAD task, use the [insulated free-outer wheelset study](../wheelset/README.md) to prepare separate tyre-to-centre and centre-to-axle fit specimens using the measured tyre bore, axle stock and intended print process. Qualify the free outer wheelset before developing centre and driven variants against their slider and bevel interfaces.
+For the insulated free-outer wheelset, use the [R02 Manchester-profile study](../wheelset/MMRS_MANCHESTER_PROFILE_STUDY.md). Confirm the contour master and then prepare separate tyre-to-centre and centre-to-axle fit specimens using the measured tyre bore, axle stock and intended print process. Qualify the free outer wheelset before developing centre and driven variants against their slider and bevel interfaces.
 
 For the existing P03 chassis, use the [first-run notes](../../sources/P03/START_HERE.md) and record the bench trial in the [trial sheets](../../docs/TRIAL_RECORDS.md). Both physical trials remain open. Loaded fit still needs body attachments and service wiring. Use the [project profile](../../.agents/skills/PROJECT_PROFILE.md) to select the editable model and check. Update this section with the resulting revision and files, checks completed, open issues and next action.
 
