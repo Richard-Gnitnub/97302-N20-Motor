@@ -1,6 +1,6 @@
 # Insulated wheelset R01
 
-The current Class 37 tyre design uses [MMRS Figure 3A in the R02 Manchester study](MMRS_MANCHESTER_PROFILE_STUDY.md). Use that study for wheel manufacture. The R01 design below records the earlier Code 110 concept and its trial inputs.
+The current Class 37 tyre design uses [MMRS Figure 3A in the R02 Manchester study](MMRS_MANCHESTER_PROFILE_STUDY.md). See the [0.005 mm Makera rotary study](MAKERA_R02_ROTARY_STUDY.md) for the simulated finish and flange comparison. The R01 design below records the earlier Code 110 concept and its trial inputs.
 
 [Open the FreeCAD wheelset study](Wheelset_R01_Concept.FCStd). The first iteration is a free outer wheelset with two steel tyres, two printed insulating centres and one plain Ø2 mm brass axle. It plugs into the [complete wheelset module](../bogie/README.md) of the modular bogie. The separate [P03 chassis trial](../../sources/P03/START_HERE.md#fit-for-the-first-run) uses its delivered wheelset arrangement.
 
