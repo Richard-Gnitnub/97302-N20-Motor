@@ -2,6 +2,8 @@
 
 [Open the R02 wheelset in FreeCAD](Wheelset_R02_Manchester_Study.FCStd). Each wheel has a turned steel tyre and a plain printed insulating disc on a Ø2 mm brass axle. The steam-driver tutorial supplies the running profile and turning method. The Class 37 centre needs a hub and a concentric tyre register. The study omits the steam wheel’s spokes, balance weights and crankpin.
 
+[Download drawing 97302-W01 (A4 PDF)](97302-W01_R02_Manchester_Wheelset.pdf). The drawing shows the assembled wheelset in section, the right wheel from outboard and an enlarged tyre section with the Figure 3A datum and nominal centre fits. It records the source model hash and the current study status.
+
 ## Change wheel diameter
 
 In FreeCAD, select **Manchester tyre design → Wheel dimensions**. Edit **Tread Diameter** in the **Data** tab and recompute. The model starts at Ø14.333 mm at the Figure 3A tread datum. A fully constrained sketch drives a native 360° revolution about the axle axis. Both tyres link to that solid. The radial move preserves the Manchester contour, the Ø12 mm seat, the shoulder and the Ø11.4 mm pilot. Check wall thickness and bogie clearance for any new diameter.
@@ -55,4 +57,5 @@ Verify the checked-in model or build a fresh study. The readback tolerance check
 bash scripts/freecad_runtime.sh development/wheelset/build_manchester_study.py --verify
 mkdir -p reports
 bash scripts/freecad_runtime.sh development/wheelset/build_manchester_study.py --build reports/Wheelset_R02_Manchester_Study.FCStd
+bash scripts/freecad_runtime.sh development/wheelset/draw_manchester_study.py reports/97302-W01_R02_Manchester_Wheelset.pdf
 ```
